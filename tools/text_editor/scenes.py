@@ -289,7 +289,7 @@ def speakers():
 
 def task_ids():
     out = []
-    for name in ("tasks.tsv", "improvements.tsv"):
+    for name in ("tasks.tsv", "upgrades.tsv"):
         rows = (ROOT / "data" / name).read_text(encoding="utf-8").split("\n")[1:]
         out += [r.split("\t")[0] for r in rows if r.strip()]
     return out
