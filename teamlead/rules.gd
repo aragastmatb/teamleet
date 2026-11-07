@@ -483,7 +483,8 @@ func start_work() -> void:
 func _arrivals() -> Array:
 	var out: Array = []
 	if day % 5 == 1:
-		out.append_array(C.tasks_with("kind", "weekly"))
+		# Unless it's been automated (unless:<flag>).
+		out.append_array(C.tasks_with("kind", "weekly").filter(func(id): return not C.TASKS[id]["tags"].any(func(tag): return tag.begins_with("unless:") and flags.has(tag.substr(7)))))
 	# The endless run has no key projects and no story chains, only the deck.
 	var keys: Dictionary = C.KEY_DAYS.get(chapter, {})
 	if keys.has(chapter_day()):

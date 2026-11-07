@@ -11,7 +11,7 @@
   "styles": "одна или несколько букв стиля: P результат, A порядок, E перемены, I люди",
   "style": "буква стиля: P, A, E или I",
   "bosses": "тип Ирины: P, A, E, I или X (хаотичная)",
-  "task": "id задачи или улучшения из data/tasks.tsv и data/improvements.tsv",
+  "task": "id задачи из data/tasks.tsv",
   "candidate": "id кандидата, например palych",
   "known": "что игрок знает: drive (мотив), hates (что не любит) или skill.pipelines / skill.infra / skill.portal / skill.support",
   "text": "слово",
@@ -230,7 +230,7 @@
     "task",
     "person"
    ],
-   "ru": "отдать задачу или улучшение человеку прямо в разговоре, без возражений; можно добавить helper и напарника",
+   "ru": "отдать задачу человеку прямо в разговоре, без возражений; можно добавить helper и напарника",
    "example": "give automate_report alex helper vika"
   },
   "grab": {
