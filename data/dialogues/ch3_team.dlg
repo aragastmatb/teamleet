@@ -3,33 +3,78 @@
 # Откровенность здесь награда: человека надо разговорить, неверный ход его закрывает (docs/characters.md).
 
 # Алексей срывается на Диму: «вкатун». Ночью «сорри, перегнул», и сообщение тут же удалено.
+# Черновик: реплики на русском, английский после правки. Сцена из арки Алексея, но про Диму: отметки Алексея сохранены.
+# Структура: стендап, потом разговор с Алексеем, разбор с Димой или посадить их вместе (трение с обеих сторон), потом ночь.
 == alex_snap
 when: chapter 3, day 2-6, here alex, here dima
 
 - Стендап. Дима рассказывает, что второй день не может поднять раннер.
-  en: Stand-up. Dima says he's been stuck on a runner for two days.
 alex [annoyed]: Второй день? Там работы на пять минут, вас на курсах вообще чему-то учат или только сертификаты выдают?
-  en: Two days? It's a five-minute job, do they teach you anything on those courses or just hand out certificates?
 - Дима краснеет и замолкает. Остальные смотрят в ноутбуки.
-  en: Dima goes red and falls silent. Everyone else looks at their laptops.
-* Алексей, давай после стендапа поговорим. -> later
-  en: Alex, let's talk after the stand-up.
-* Дима, после стендапа разберём раннер вместе. -> with_dima
-  en: Dima, we'll go through the runner together after the stand-up.
+{if flag dima_payments} - В эту же секунду в общем чате всплывает сообщение от Стаса: «Дима, спасибо за вчерашний созвон, всё взлетело!» Его никто не комментирует.
+* Алексей, после стендапа поговорим. -> later
+* Дима, а что именно не поднимается? -> on_point
 * (Продолжить стендап.) -> go_on
-  en: (Carry on with the stand-up.)
 
--- later
-alex [annoyed]: Да что я такого сказал-то?
-  en: What did I even say?
-> flag alex_snap_talked
+-- on_point
+dima [embarrassed]: Ну… он регистрируется, а потом сразу отваливается. Я уже и перезапускал, и…
+alex [annoyed]: Токен у него протух, это же видно сразу.
+- Алексей говорит это так, будто ответ был очевиден всем, кроме Димы. Хотя никто, кроме Алексея, его не знал.
+* Раз знаешь, сядьте вместе после стендапа. -> pair
+* Спасибо. Дима, токен, понял? -> token
+* Дима, после стендапа разберём вместе. -> with_dima
+
+-- pair
+alex [annoyed]: У меня свои задачи горят, мне сейчас не до курсов повышения квалификации.
+dima [worried]: Да не надо, я сам, честно…
+* Полчаса. Это тоже твоя задача, Алексей. -> pair_go
+* Ладно, Дима, разберёмся вдвоём. -> with_dima
+
+-- pair_go
+- Они садятся рядом. Первые десять минут Алексей объясняет отрывисто и смотрит в свой телефон.
+- Потом Дима спрашивает, почему токен вообще протухает раз в неделю, и Алексей замолкает. Ещё через двадцать минут они вдвоём находят, что ротацию кто-то когда-то настроил криво.
+alex [neutral]: …Ладно, нормальный вопрос был.
+> flag alex_dima_paired
+> flag dima_noticed
+> learn dima infra 1
+> mood dima +0.5
+> mood alex -0.3
+> style I 0.3
+-> night
+
+-- token
+dima [embarrassed]: Понял. Спасибо.
+- Через пять минут раннер работает. Про курсы больше никто не вспоминает, по крайней мере вслух.
+> mood dima -0.5
+> style P 0.2
 -> night
 
 -- with_dima
 dima [embarrassed]: Да я сам… ну ладно, давай.
-  en: I can do it myself… OK, fine, let's.
 > mood dima +0.5
 > flag alex_snap_dima_helped
+> flag dima_noticed
+-> night
+
+-- later
+- После стендапа Алексей догоняет вас у кофемашины первым.
+alex [annoyed]: Да что я такого сказал-то? Второй день, раннер!
+* При всех так не надо. Есть что сказать, скажи ему лично. -> alex_rule
+* Ты ведь тоже когда-то с чего-то начинал. -> alex_past
+
+-- alex_rule
+alex [annoyed]: Ладно. Лично так лично.
+> flag alex_snap_talked
+> style A 0.3
+-> night
+
+-- alex_past
+alex [neutral]: Я начинал с того, что за мной один человек всё перепроверял, каждую строчку, и ни разу не…
+- Он обрывает себя и смотрит в кружку.
+alex [annoyed]: Неважно. Понял я, понял.
+> flag alex_snap_talked
+> flag alex_snap_past
+> style I 0.3
 -> night
 
 -- go_on
@@ -39,7 +84,28 @@ dima [embarrassed]: Да я сам… ну ладно, давай.
 
 -- night
 - Ночью в чате появляется сообщение Алексея Диме: «сорри, перегнул». Через минуту оно удалено. Судя по отметке «прочитано», Дима успел увидеть.
-  en: That night a message from Alex to Dima appears in the chat: "sorry, went too far." A minute later it's deleted. The "read" mark says Dima saw it.
+* (Утром сказать Алексею, что Дима видел.) -> tell_alex
+* (Утром спросить Диму, видел ли он.) -> ask_dima
+* (Не вмешиваться.) -> end
+
+-- tell_alex
+alex [embarrassed]: …Видел, значит.
+- Он ставит кружку и идёт к столу Димы. Что он говорит, вам не слышно, но разговор короткий, и Дима потом кивает.
+> flag alex_apologized
+> mood dima +0.5
+> mood alex +0.3
+-> end
+
+-- ask_dima
+dima [neutral]: Видел. Да он в общем-то прав, я правда второй день с этим раннером.
+* Второй день это нормально. Ненормально делать вид, что знаешь. -> dima_ok
+* Не бери в голову. -> end
+
+-- dima_ok
+{if flag dima_faked} - Дима машинально смотрит на стикер на мониторе: «не знаю, уточню». Стикер уже выцвел.
+dima [happy]: Ага. Это я уже выучил.
+> flag dima_noticed
+> trust dima +0.5
 -> end
 
 
@@ -89,37 +155,89 @@ vika [neutral]: Пока знают.
 
 
 # Дима ночью набрал себе задач до пяти (grab берёт их по-настоящему); «я ещё курсы не выплатил».
+# Черновик: реплики на русском, английский после правки.
+# Структура: спросить зачем или посмотреть, что он взял; среди пяти есть то, что он делает лучше всех, и то,
+# за что ему браться рано. «Курсы не выплатил» он скажет, только если не давить. Отдать лишнее: Гене (учит),
+# оставить ему задачи про людей (его сила) или просто урезать. Он будет спорить.
 == dima_grab
 when: chapter 3, day 2-7, here dima, busy dima < 4
 
 > grab dima 5
 - Утром у Димы в работе пять задач. Вчера вечером было меньше: остальные он ночью забрал из очереди сам, никого не спросив.
-  en: In the morning Dima has five tasks in progress. Last night he had fewer: he took the rest from the queue himself overnight, without asking anyone.
 dima [excited]: Я успею, честно, там всё мелкое, а раунд же скоро, надо показать, что мы тянем!
-  en: I'll make it, honestly, they're all small, and the round's coming, we have to show we can pull it off!
-* Оставь две, остальные раздадим. -> trim
-  en: Keep two, we'll hand out the rest.
 * Зачем тебе пять? -> why
-  en: Why five?
+* Покажи, что ты взял. -> look_tasks
+* Оставь две, остальные раздадим. -> trim
 * Ну раз успеешь, давай. -> let
-  en: Well, if you'll make it, go on.
 
 -- why
-dima [embarrassed]: Ну… если раунд не поднимут, кого первыми? Новеньких. А я ещё курсы не выплатил.
-  en: Well… if the round falls through, who goes first? The new ones. And I still haven't paid off the course.
+dima [embarrassed]: Ну просто… я быстрый. Мне нетрудно.
+* (Подождать, ничего не говорить.) -> wait
+* Быстрый или нет, пять это много. Покажи, что там. -> look_tasks
+
+-- wait
+- Пауза затягивается. Дима крутит в руках маркер.
+dima [sad]: Ну… если раунд не поднимут, кого первыми? Новеньких. А я ещё курсы не выплатил.
 - Последнее он говорит куда-то в сторону, будто не вам.
-  en: He says the last part off to one side, as if not to you.
 > flag dima_grab_why
+> flag dima_noticed
+* Покажи, что ты взял. -> look_tasks
 * Оставь две, остальные раздадим. -> trim
-  en: Keep two, we'll hand out the rest.
-* Ну раз успеешь, давай. -> let
-  en: Well, if you'll make it, go on.
+
+-- look_tasks
+- Три задачи из пяти про людей: ответить продуктовой команде, переписать инструкцию, провести новеньких из банка по стенду. Четвёртая про сертификаты стендов, за такие Дима ещё ни разу не брался.
+{if flag dima_kyc_guide} - Ещё одна от Ольги: «Дима, глянешь, у нас опять вопрос». Её он взял первой.
+dima [excited]: С сертификатами разберусь, там всё гуглится.
+{if flag dima_faked} - На мониторе висит стикер: «не знаю, уточню». Дима на него не смотрит.
+* А это ты знаешь или «гуглится»? -> honest_cert
+* Ладно, разбирайся. -> let
+
+-- honest_cert
+dima [embarrassed]: …Не знаю. Уточню.
+{if flag dima_faked} - Он произносит это, как выученное правило, и даже немного улыбается.
+* Сертификаты отдай Гене, пусть покажет, как. -> to_gena
+* Оставь себе всё, что про людей. Остальное верни в очередь. -> keep_his
+* Оставь две, остальные раздадим. -> trim
+
+-- to_gena
+{if here gena} gena [neutral]: Давай.
+{if here gena} dima [worried]: Да я бы и сам, если что…
+{if here gena} gena [neutral]: Сам. В следующий раз. Сейчас смотри.
+{if here gena} > learn dima infra 1
+{if here gena} > drop dima 4
+{if here gena} > flag dima_grab_gena
+{if not here gena} - Гены нет, и сертификаты возвращаются в общую очередь.
+{if not here gena} > drop dima 4
+-> end
+
+-- keep_his
+dima [worried]: А так можно? Это же… ну, не настоящие задачи. Настоящие это раннеры, сертификаты.
+* Это и есть настоящие. У тебя они получаются лучше всех. -> real
+* Пока так, а там посмотрим. -> keep_quiet
+
+-- real
+- Дима смотрит на вас так, будто проверяет, не шутка ли это.
+dima [happy]: Ладно. Тогда я Ольгиных новеньких сегодня проведу как надо, с картинками.
+> drop dima 3
+> days focus_until_dima 5
+> reveal dima skill.support
+> flag dima_grab_focus
+> flag dima_noticed
+> mood dima +1
+> trust dima +0.5
+> style I 0.3
+-> end
+
+-- keep_quiet
+dima [neutral]: Хорошо.
+> drop dima 3
+> days focus_until_dima 5
+> flag dima_grab_focus
+-> end
 
 -- trim
 dima [sad]: Ладно… как скажешь.
-  en: OK… your call.
 - Лишние задачи возвращаются в очередь.
-  en: The extra tasks go back to the queue.
 > drop dima 2
 > days focus_until_dima 5
 > mood dima -0.5
@@ -128,7 +246,7 @@ dima [sad]: Ладно… как скажешь.
 
 -- let
 dima [happy]: Спасибо! Не подведу!
-  en: Thanks! I won't let you down!
+- Ночью он ещё онлайн, а сообщения в рабочем чате приходят всё короче.
 > energy dima -1
 > flag dima_grab_let
 > style P 0.3
@@ -368,60 +486,84 @@ vika [sarcastic]: Там тоже так говорили.
 -> end
 
 
-# Дима, вечером. Сам он говорит только «меня, да?». Про школу расскажет тому, кто не отмахнётся,
-# а сразу спросить про школу можно, если в главе 2 игрок поймал его оговорку.
+# Дима, вечером. Сам он говорит только «меня, да?». Черновик: реплики на русском, английский после правки.
+# Про школу он расскажет только тому, кто раньше его замечал (dima_noticed); остальным «в другой сфере».
+# Сразу спросить про школу можно, если в главе 2 игрок поймал его оговорку. На экране у него вакансии.
+# Дальше главное: услышать, что ему нравилось в школе, и назвать это вслух как его работу здесь.
 == reveal_dima
 at: evening
 when: chapter 3, flag layoff_until, here dima
 
 - Дима задерживается у вашего стола, делая вид, что ждёт, пока докачается обновление.
-  en: Dima lingers by your desk, pretending to wait for an update to finish downloading.
+- Ноутбук у него открыт на сайте с вакансиями. Он замечает ваш взгляд и прикрывает крышку наполовину.
 dima [worried]: Можно честно? Если что, то меня, да? Я же новенький, с курсов.
-  en: Can I ask straight? If it comes to it, it's me, right? I'm the new one, off a course.
 * С чего ты взял? -> why
-  en: What makes you think that?
-{if flag dima_docs:school} * Ты тогда про школу оговорился. -> school
-  en: You let something slip about a school, that time.
+{if flag dima_slip} * Ты тогда про школу оговорился. -> school
+* У тебя вакансии открыты. -> tab
 * Я сейчас ничего не могу обещать. -> honest
-  en: I can't promise anything right now.
 
 -- why
 dima [sad]: Ну а кого ещё… На прошлом месте лид при всех говорил, что таких, как я, после курсов надо пачками отсеивать, и все смеялись. Я тоже смеялся.
-  en: Well, who else… At my last place the lead used to say in front of everyone that people like me, off courses, should be weeded out in batches, and everyone laughed. I laughed too.
 * Здесь не прошлое место. -> brush
-  en: This isn't your last place.
 * А до курсов ты чем занимался? -> before
-  en: And what did you do before the course?
 
 -- brush
 dima [neutral]: Ага… да, конечно.
-  en: Yeah… sure, of course.
 - Обновление, судя по всему, докачалось.
-  en: The update, apparently, has finished.
 > flag dima_closed
 -> end
 
+-- tab
+dima [embarrassed]: Это так, на всякий случай. Посмотреть, возьмут ли обратно.
+* Обратно куда? -> before_where
+* Понимаю. Иди домой, поздно уже. -> end
+
 -- before
 dima [embarrassed]: Да так… работал.
-  en: Oh… worked.
-* Где? -> school
-  en: Where?
+* Где? -> before_where
 * Ладно, иди домой, поздно уже. -> end
-  en: OK, go home, it's late.
+
+-- before_where
+{if flag dima_noticed} -> school
+dima [neutral]: Да неважно, в другой сфере. Это уже не важно.
+- Он закрывает ноутбук совсем.
+> flag dima_revealed_partly
+-> end
 
 -- school
 dima [embarrassed]: В школе, информатику вёл, восемь лет. Только я однажды понял, что объясняю детям то, чего сам ни разу по-настоящему не делал.
-  en: At a school, I taught computing, eight years. Only one day I realised I was explaining things to kids I'd never actually done myself.
 dima [neutral]: Машину продал, пошёл на курсы, до сих пор за них плачу… В школу меня, наверное, обратно возьмут, только ребята же спросят, как оно там, в айти.
-  en: Sold my car, went on a course, I'm still paying for it… The school would probably take me back, only the kids are bound to ask what it was like, in IT.
 - Он улыбается, будто это шутка.
-  en: He smiles, as if it were a joke.
 > flag dima_revealed
+* А тебе там нравилось? В школе. -> liked
+* Решаю я. И я видел, что ты умеешь. -> seen
+* Спасибо, что рассказал. -> end
+
+-- liked
+dima [neutral]: Нравилось, когда у них в глазах щёлкало. Вот сидит человек, не понимает, не понимает, и вдруг понял. Ради этого я там и сидел восемь лет.
+{if flag dima_kyc_guide} dima [happy]: У Ольгиных ребят, кстати, тоже так щёлкнуло. Я потом полдня ходил довольный.
+{if flag dima_payments} dima [happy]: И у «Платежей» на созвоне. Я даже не думал, что тут такое бывает.
+* Так это и есть твоя работа здесь. Не только раннеры. -> named
+* Понимаю. -> end
+
+-- named
+- Дима долго молчит. Потом открывает ноутбук и закрывает вкладку с вакансиями.
+dima [embarrassed]: На курсах про такое ни слова не было. Там учили, как поднять кластер, а не как объяснить человеку, зачем он ему.
+> flag dima_named
+> flag dima_noticed
+> learn dima support 1
+> trust dima +1
+> mood dima +1
+> style I 0.3
+-> end
+
+-- seen
+dima [sad]: Спасибо. Только видел-то ты, а решать будут по цифрам, да?
+> trust dima +0.5
 -> end
 
 -- honest
 dima [sad]: Понял… спасибо, что хоть не врёшь.
-  en: Got it… thanks for not lying, at least.
 > flag dima_revealed_partly
 -> end
 
