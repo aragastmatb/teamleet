@@ -283,64 +283,115 @@ oleg [neutral]: Хорошо, только побыстрее, у нас тож�
 -> end
 
 
-# Дима остался: на передаче знаний покупатель находит его страницу в вики.
+# Дима остался: передача знаний покупателю. Черновик: реплики на русском, английский после правки.
+# Структура: кто ведёт сессию (Дима, Гена или вы); если Дима, он замирает на первом трудном вопросе:
+# подхватить, подсказать или ждать. Ждать можно, только если он уже научился говорить «не знаю, уточню»
+# (правило из главы 1) или услышал, что объяснять и есть его работа (раскрытие в главе 3); иначе он начнёт сочинять.
 == echo_dima_docs
 place: meeting_room
 when: chapter 4, day 8-13, here dima
 
-- Передача знаний: инженеры покупателя открывают вики.
-  en: Knowledge handover: the buyer's engineers open the wiki.
+- Передача знаний: инженеры покупателя рассаживаются в переговорке и открывают вики.
 {if flag dima_docs_seen} buyer [happy]: А это кто писал, про выкатку на стенд, с картинками? Первый раз вижу, чтобы у кого-то такое было понятно.
-  en: And who wrote this, about deploying to a test environment, with pictures? First time I've seen anyone make that clear.
 {if flag dima_docs_seen} - Дима краснеет и смотрит в стол.
-  en: Dima goes red and looks at the table.
-{if flag dima_docs_seen} > shrink bus_factor 0.5
-{if flag dima_docs_seen} * Дима писал. -> credit
-  en: Dima wrote it.
-{if flag dima_docs_seen} * Командой писали. -> team
-  en: We wrote it as a team.
-{if not flag dima_docs_seen} buyer [neutral]: Вики у вас, честно говоря, так себе, половина страниц на одного читателя.
-  en: Your wiki, honestly, isn't great, half the pages make sense to one reader only.
-{if not flag dima_docs_seen} dima [excited]: А можно я распишу? С картинками, я умею, правда!
-  en: Can I write it up? With pictures, I'm good at that, honestly!
-{if not flag dima_docs_seen} * Давай. -> write
-  en: Go for it.
-{if not flag dima_docs_seen} * Не до картинок сейчас. -> no_time
-  en: No time for pictures right now.
+{if not flag dima_docs_seen} buyer [neutral]: Вики у вас, честно говоря, так себе, половина страниц написана для одного читателя.
+- Кому-то надо вести сессию. Все почему-то смотрят на вас.
+* Дима, веди ты. -> dima_leads
+{if here gena} * Гена, расскажешь? -> gena_leads
+* Я проведу. -> you_lead
+{if not flag dima_docs_seen} * Дима, распиши им вики с картинками, а сессию проведу я. -> write
+
+-- dima_leads
+{if not flag dima_named} dima [worried]: Я? Перед покупателем? Может, лучше Гена…
+{if flag dima_named} dima [embarrassed]: Ладно. Это же, по сути, урок, да?
+- Дима встаёт к экрану. Первые пять минут идут ровно, по картинкам. Потом инженер покупателя поднимает руку.
+buyer [neutral]: А что будет, если токен раннера протухнет посреди релиза?
+- Дима замирает с маркером в руке.
+* (Подхватить и ответить за него.) -> rescue
+* (Подсказать одно слово: «ротация».) -> hint
+* (Ждать. Пусть выплывает сам.) -> wait
+
+-- wait
+{if flag dima_named} -> wait_ok
+{if flag dima_kyc:rule} -> wait_ok
+dima [embarrassed]: Ну, там… он, наверное, сам перевыпустится, Chainer же умный, он такое…
+- Инженер покупателя что-то помечает в блокноте и перестаёт поднимать руку.
+* (Подхватить.) -> rescue
+* (Не вмешиваться.) -> session_bad
+
+-- wait_ok
+dima [neutral]: Не знаю. Честно. Уточню и сегодня же пришлю вам письменно, с картинкой.
+- Инженер покупателя кивает и, кажется, впервые за встречу перестаёт смотреть на часы.
+-> session_good
+
+-- hint
+dima [excited]: А! Ротация! У нас ровно такая история была…
+{if flag alex_dima_paired} - И он рассказывает, как они с Алексеем искали, почему токен протухает раз в неделю. Алексей в углу делает вид, что не слушает, но слушает.
+-> session_good
+
+-- rescue
+- Вы отвечаете за него. Дима благодарно кивает и дальше ведёт тише, сверяясь с вами взглядом на каждом слайде.
+> shrink bus_factor 0.75
+> flag dima_session_rescued
+-> end
+
+-- session_good
+- Дальше сессия идёт так, как идут хорошие уроки: Дима рисует, спрашивает в ответ, и к концу часа вопросы инженеров адресованы уже только ему.
+buyer [happy]: Он у вас ещё и объяснять умеет? Нам бы такого на онбординг, у нас сорок команд переезжать будут.
+> shrink bus_factor 0.5
+> learn dima support 1
+> flag dima_led
+> mood dima +1
+* Дима писал и вёл. Это его работа. -> credit
+* Командой делали. -> team
 
 -- credit
-buyer [happy]: Он у вас ещё и объяснять умеет? Нам бы такого на онбординг.
-  en: He can explain things too? We could use someone like that for onboarding.
 dima [happy]: Да я так… восемь лет практики.
-  en: Oh, it's nothing… eight years' practice.
 - Последнее он говорит очень тихо.
-  en: He says the last part very quietly.
 > flag dima_credited
 > trust dima +1
-> mood dima +1
 > style I 0.3
 -> end
 
 -- team
 - Дима кивает вместе со всеми.
-  en: Dima nods along with everyone else.
 > flag dima_uncredited
 > mood dima -0.5
 > taras +0.5
 -> end
 
+-- session_bad
+- Сессия дотягивает до конца по вики. Инженеры покупателя уходят вежливые и без вопросов.
+> shrink bus_factor 0.75
+> flag dima_session_bad
+> mood dima -1
+-> end
+
+-- gena_leads
+- Гена проводит сессию так, как пишет коммиты: коротко, точно и без единого лишнего слова. Инженеры покупателя записывают всё меньше.
+buyer [neutral]: Спасибо. А есть кто-то, кто объяснит попроще? Для наших джунов.
+- Все поворачиваются к Диме.
+* Дима, добавишь? -> dima_adds
+* (Закончить.) -> end
+
+-- dima_adds
+- Дима выходит к доске и за десять минут рисует то, что Гена рассказывал час. Гена смотрит на схему и молча кивает.
+> shrink bus_factor 0.6
+> learn dima support 1
+> flag dima_led
+> mood dima +0.5
+-> end
+
+-- you_lead
+- Вы ведёте сессию сами. Дима сидит рядом и на середине осторожно поправляет одну стрелку на схеме.
+> shrink bus_factor 0.75
+-> end
+
 -- write
 dima [happy]: Я быстро! Ну, в смысле, хорошо!
-  en: I'll be quick! I mean, I'll do it well!
 > shrink bus_factor 0.75
 > energy dima -1
 > mood dima +1
--> end
-
--- no_time
-dima [neutral]: А… ну да, конечно.
-  en: Oh… right, of course.
-> mood dima -0.5
 -> end
 
 
@@ -350,24 +401,94 @@ place: meeting_room
 when: chapter 4, day 8-13, laid_off dima
 
 - Передача знаний: инженеры покупателя открывают вики.
-  en: Knowledge handover: the buyer's engineers open the wiki.
 buyer [happy]: А это кто писал, про выкатку на стенд, с картинками? Можно с этим человеком поговорить?
-  en: And who wrote this, about deploying to a test environment, with pictures? Could we talk to that person?
 > shrink bus_factor 0.6
 * Он у нас больше не работает. -> gone
-  en: He doesn't work here any more.
 * Дам контакт. -> contact
-  en: I'll give you his contact.
 
 -- gone
 buyer [neutral]: Жаль. Ладно, по картинкам разберёмся.
-  en: Pity. Fine, we'll manage from the pictures.
 -> end
 
 -- contact
-- Вечером от Димы сообщение: «Мне звонили!! Спасибо!!»
-  en: In the evening a message from Dima: "They called me!! Thanks!!"
+{if flag dima_named} - Через неделю от Димы сообщение: «Меня берут к ним на онбординг команд. Представляешь, за то, чему на курсах вообще не учили».
+{if not flag dima_named} - Вечером от Димы сообщение: «Мне звонили!! Спасибо!!»
 > flag dima_referred
+-> end
+
+
+# Финал арки Димы: он сам говорит, чем хочет заниматься. Только если остался и его замечали (dima_noticed).
+# Черновик: реплики на русском, английский после правки.
+# Своё у него то, чему на курсах не учат: работать с людьми, подключать и учить. Решить, что с этим делать:
+# отнести Ирине, отдать его покупателю на онбординг или оставить «и то, и другое» (трение: раннеры никуда не денутся).
+== dima_found
+when: chapter 4, day 14-19, here dima, flag dima_noticed
+
+- Дима приходит с открытым ноутбуком. На экране документ: «Онбординг команд в Chainer. Программа на первый месяц».
+dima [embarrassed]: Можно на минутку? Я тут посчитал. За эти месяцы я подключил к нам больше команд, чем поднял раннеров. И мне кажется, я наконец понял, чем хочу заниматься.
+* Рассказывай. -> tell
+* А как же раннеры, сертификаты? Ты же хотел стать инженером. -> doubt
+* Давай после сделки. -> later
+
+-- doubt
+dima [neutral]: Хотел. Думал, что настоящий айтишник это тот, кто поднимает кластер, а всё остальное так, для тех, кто не дотянул.
+dima [neutral]: А потом заметил, что кластер у нас поднимет любой, а сесть с чужой командой и довести её до первого релиза почему-то не может никто.
+-> tell
+
+-- tell
+dima [excited]: На курсах этому вообще не учат. Там про кубер, про пайплайны, а про то, как увидеть, где у человека застряло, ни слова. А я это, оказывается, умею. Восемь лет умел, просто не знал, что это тут нужно.
+{if flag dima_kyc_guide} dima [happy]: Ольга, кстати, до сих пор зовёт меня на их ретро. Говорит, на всякий случай.
+{if flag dima_payments} dima [happy]: И Стас из «Платежей» спрашивал, не можем ли мы так же провести их новеньких.
+* Пиши предложение, я понесу его Ирине Викторовне. -> to_irina
+{if flag dima_led} * Покупатель как раз просил человека на онбординг. Начинай с них. -> to_buyer
+* Хорошо, но раннеры тоже остаются за тобой. -> both
+
+-- to_irina
+- На следующий день вы приносите программу Ирине Викторовне. Она листает её дольше, чем обычно читает что-либо от вас.
+boss [neutral]: Онбординг. Покупатель, кстати, спрашивал, кто у нас этим занимается. Пусть будет он.
+> flag dima_found
+> flag dima_found_role
+> learn dima support 1
+> trust dima +1
+> mood dima +1
+> boss +0.3
+> style I 0.3
+-> end
+
+-- to_buyer
+dima [happy]: Сорок команд… Это же целая школа.
+- Он говорит это без тени шутки, и впервые за всё время слово «школа» у него звучит не как оправдание.
+> flag dima_found
+> flag dima_found_buyer
+> learn dima support 1
+> trust dima +1
+> mood dima +1
+> style E 0.3
+-> end
+
+-- both
+dima [neutral]: Конечно. Я понимаю.
+- Программу онбординга он доделывает по вечерам, после раннеров. Раннеры у него теперь тоже поднимаются с первого раза.
+> flag dima_found
+> energy dima -1
+> style P 0.3
+-> end
+
+-- later
+dima [neutral]: Да, конечно. После сделки.
+- Документ он закрывает, но не удаляет.
+> flag dima_found_later
+> mood dima -1
+-> end
+
+
+# Диму не замечали: финала арки не будет. Он остался тем же, кто старается не отставать.
+== dima_quiet
+when: chapter 4, day 14-19, here dima, not flag dima_noticed
+
+- На стендапе очередь доходит до Димы.
+dima [neutral]: У меня всё нормально. Стараюсь не отставать.
+- Он говорит это так же, как в первый месяц, слово в слово.
 -> end
 
 
