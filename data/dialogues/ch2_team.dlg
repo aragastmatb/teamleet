@@ -6,30 +6,30 @@ place: home_night
 at: evening
 when: chapter 2, day 3-9, here alex
 
-- 23:40. В чат падает алерт: у «Кредита Доверия» не проходят выкладки. Через минуту пишет Алексей.
+- В чат падает алерт: у «Кредита Доверия» не проходят запросы в наш сервис. Через минуту пишет Алексей.
   en: 23:40. An alert drops into the chat: Trust Credit Bank's deliveries are failing. A minute later Alex writes.
 alex [neutral]: Видел, я на связи, сам починю, никого не дёргай.
   en: Seen it, I'm on it, I'll fix it myself, don't wake anyone.
-{if here gena} * Подключи Гену, он этот кусок знает. -> pair
-  en: Bring Gena in, he knows that part.
 * Хорошо, держи в курсе. -> alone
   en: OK, keep me posted.
 * Отбой, утром починим всей командой. -> morning
   en: Stand down, we'll fix it in the morning, all of us.
+*  -> conference
+  en: 
 
--- pair
+-- gena
 alex [annoyed]: Не надо Гену… раньше за мной один человек всегда перепроверял.
   en: Leave Gena out of it… there used to be someone who always double-checked after me.
 - «Печатает…» появляется и пропадает. Дважды.
   en: "Typing…" appears and disappears. Twice.
 alex [neutral]: Да неважно, справлюсь.
   en: Never mind, I'll manage.
-* Это не обсуждается, Гена подключается. -> pair_insist
+* Это не обсуждается, Гена подключается. -> delivered
   en: Not up for discussion, Gena's joining.
 * Ладно, сам так сам. -> alone
   en: Fine, on your own then.
 
--- pair_insist
+-- delivered
 gena [tired]: Подключился. Показывай, что накрутил.
   en: I'm on. Show me what you've done.
 - В 01:20 выкладки проходят. Алексей пишет «спасибо». Гене, не вам, и то через полчаса.
@@ -61,6 +61,35 @@ alex [annoyed]: Утром у банка уже совещание про нас
 > style A 0.3
 -> end
 
+-- conference
+*  -> delivery
+  en: 
+*  -> endpoint
+  en: 
+*  -> alone
+  en: 
+
+-- endpoint
+*  -> alone
+  en: 
+*  -> vika
+  en: 
+
+-- delivery
+*  -> gena
+  en: 
+*  -> alone
+  en: 
+
+-- vika
+*  -> alone
+  en: 
+*  -> fixed
+  en: 
+
+-- fixed
+-> end
+
 
 # Вика: Ирина осаживает её на разборе, Борис Аркадьевич «шутит». Жёсткость Ирины — у жёстких типов (P, X).
 == vika_review
@@ -79,14 +108,14 @@ boris [happy]: Ирина Викторовна, ну что вы, Вика у н
   en: Oh, Irina, come on, Vika's the face of the team, with a face like that, anyone would sign off!
 - Кто-то из продуктовых смеётся. Вика улыбается ровно настолько, насколько положено.
   en: Someone from the product teams laughs. Vika smiles exactly as much as is expected.
-* Подключение от начала до конца сделала Вика. -> credit
+* Подключение от начала до конца сделала Вика. -> deal
   en: The onboarding, start to finish, is Vika's work.
-* Борис Аркадьевич, давайте по делу. -> cut_boris
+* Борис Аркадьевич, давайте по делу. -> ask_to_stop
   en: Boris, let's stick to the point.
 * (Промолчать.) -> silent
   en: (Say nothing.)
 
--- credit
+-- deal
 boss [neutral]: Принято.
   en: Noted.
 - После разбора Вика проходит мимо вашего стола и, не останавливаясь, бросает: «Не стоило».
@@ -98,9 +127,16 @@ boss [neutral]: Принято.
 > trust vika +1
 > taras -0.5
 > style I 0.5
--> end
+*  -> end
+  en: 
+*  -> end
+  en: 
+*  -> end
+  en: 
+*  -> end
+  en: 
 
--- cut_boris
+-- increase_conflict
 boris [embarrassed]: Да я же шучу, совсем шуток не понимаете…
   en: I'm only joking, nobody gets a joke anymore…
 boss [neutral]: По делу так по делу, дальше.
@@ -111,7 +147,10 @@ boss [neutral]: По делу так по делу, дальше.
 > flag vika_covered
 > trust vika +1
 > style A 0.3
--> end
+*  -> deal
+  en: 
+*  -> end
+  en: 
 
 -- silent
 - Разбор идёт дальше. Вика досказывает свой слайд так, будто ничего не было.
@@ -121,7 +160,21 @@ boss [neutral]: По делу так по делу, дальше.
 > flag vika_review_silent
 > mood vika -1
 > taras +0.5
--> end
+*  -> increase_conflict
+  en: 
+*  -> calm_down
+  en: 
+*  -> deal
+  en: 
+
+-- ask_to_stop
+*  -> increase_conflict
+  en: 
+*  -> end
+  en: 
+
+-- calm_down
+-> deal
 
 
 # Дима: засиживается с документацией, обмолвка «у нас в школе».
@@ -173,30 +226,205 @@ dima [neutral]: Ещё пять минуточек…
 
 
 # Гена: ночные коммиты в старый Jenkins. Если он остался в vim, Алексей не упустит случая.
+# Структура: можно влезть глубже (посмотреть коммиты, написать в личку, разобраться, что с этим делать) или выйти на любом шаге.
+# Починить «единственного, кто знает» можно по-разному: стать вторым самому, дать Гене напарника, отдать на ревью Алексею.
 == gena_night
 when: chapter 2, day 4-12, here gena
 
-- Утром в рабочем чате висят ночные уведомления от бота: «Гена отправил изменения в старый Jenkins», в 03:12, в 03:40 и в 04:05.
+- Утром в рабочем чате висят ночные уведомления от бота: «Restarting Old Jenkins», в 03:12, в 03:40 и в 04:05.
   en: In the morning the work chat has overnight notifications from the bot: "Gena pushed changes to old Jenkins", at 03:12, 03:40 and 04:05.
-{if not flag gena_tools} alex [sarcastic]: Гена опять всю ночь в своём vim сидел, днём-то не успевает, у нас теперь всё быстрее.
+{if not flag gena_tools} alex [sarcastic]: Гена опять всю ночь со своим Дженкинсом сидел? Ты бы хоть иногда, разнообразия для, выходил из своих консолей, инструменты новые смотрел, полезным бы чем нибудь занимался...
   en: Gena was up all night in his vim again, can't keep up in the day, everything's faster for the rest of us now.
 gena [tired]: Доброе.
   en: Morning.
-* Гена, что там ночью было? -> ask
-  en: Gena, what was that last night?
+{if not flag gena_tools} * Алексей, ты в своих задачах разберись сначала. -> shut_alex
+  en: Alex, count your own commits.
+{if not flag gena_tools} * Ну а что, Гена же у нас никуда не спешит, зато делает это основательно. -> laugh_alex
+  en: (Smirk.)
+* (Открыть, что он там наменял.) -> diff
+  en: (Open what he changed.)
+* (Написать Гене в личку.) -> dm
+  en: (Message Gena privately.)
 * Ночью не работаем, это не просьба. -> order
-  en: No working at night, that's not a request.
+  en: No working at night, and that's not a request.
 * (Ничего не говорить.) -> nothing
   en: (Say nothing.)
 
--- ask
-gena [neutral]: Не спалось. Подкрутил кое-что.
-  en: Couldn't sleep. Tweaked a few things.
-gena [neutral]: Если старый Jenkins однажды встанет, лучше, чтобы было кому поднять.
-  en: If old Jenkins ever goes down, better there's someone to bring it back.
-- «Кому» он произносит так, будто это может быть только один человек.
-  en: He says "someone" as if it could only ever be one person.
-> flag gena_night_asked
+-- shut_alex
+alex [annoyed]: Я просто сказал.
+  en: I'm just saying.
+- Гена не поднимает головы, но через минуту в чате появляется его «+» под вашим сообщением.
+  en: Gena doesn't look up, but a minute later his "+" appears under your message.
+> mood gena +0.3
+> mood alex -0.3
+* (Открыть, что он там наменял.) -> diff
+  en: (Open what he changed.)
+* (Написать Гене в личку.) -> dm
+  en: (Message Gena privately.)
+* (На этом всё.) -> end
+  en: (That's all.)
+
+-- laugh_alex
+- Алексей ловит вашу усмешку и доволен. Гена молча надевает наушники.
+  en: Alex catches your smirk and looks pleased. Gena silently puts his headphones on.
+> mood gena -1
+> taras +0.5
+> flag gena_night_laughed
+-> end
+
+-- diff
+- В коммитах ни одного описания. Переписан скрипт ночного бэкапа, подняты таймауты, а в начале файла одна строчка: «# не трогать. Г.»
+  en: Not a single description in the commits. The nightly backup script is rewritten, timeouts are raised, and at the top of the file there's one line: "# don't touch. G."
+- Судя по логам, бэкап последние две недели молча падал. Никто, кроме Гены, этого не заметил.
+  en: Judging by the logs, the backup had been silently failing for the last two weeks. Nobody but Gena noticed.
+> flag gena_night_seen
+* (Написать Гене в личку.) -> dm_seen
+  en: (Message Gena privately.)
+* (Скинуть ссылку Алексею: «Глянь».) -> alex_review
+  en: (Send Alex the link: "Take a look.")
+* (Закрыть вкладку.) -> end
+  en: (Close the tab.)
+
+-- dm
+* Что там ночью было? -> probe
+  en: What was that last night?
+* Ты хоть спал? -> slept
+  en: Did you sleep at all?
+
+-- slept
+gena [neutral]: Спал.
+  en: I did.
+- Зелёная точка «в сети» у него не гасла с вечера.
+  en: His green "online" dot hasn't gone out since last night.
+* Что там ночью было? -> probe
+  en: What was that last night?
+* Ладно. -> end
+  en: All right.
+
+-- probe
+gena [neutral]: Подкрутил кое-что.
+  en: Tweaked a few things.
+* Что именно? -> probe_more
+  en: What exactly?
+* Ладно, только спи иногда. -> end
+  en: Fine, just sleep sometimes.
+
+-- probe_more
+gena [neutral]: Бэкап.
+  en: The backup.
+- Больше он ничего не пишет. Видимо, этого достаточно.
+  en: He writes nothing else. Apparently that's enough.
+-> core
+
+-- dm_seen
+* Я видел бэкап. -> seen_said
+  en: I saw the backup.
+* Что там ночью было? -> probe
+  en: What was that last night?
+
+-- seen_said
+gena [neutral]: Посмотрел, значит.
+  en: So you looked.
+- «Печатает…» висит долго.
+  en: "Typing…" hangs there for a long time.
+gena [neutral]: Он бы в пятницу лёг. До понедельника никто бы не заметил.
+  en: It would've gone down on Friday. Nobody would've noticed till Monday.
+> trust gena +0.3
+-> core
+
+-- core
+* Покажешь мне, как он устроен? -> show_me
+  en: Will you show me how it works?
+{if here dima} * Возьми Диму, пусть посмотрит, как ты это делаешь. -> pair_dima
+  en: Take Dima along, let him see how you do it.
+* Спасибо. -> thanks
+  en: Thanks.
+
+-- show_me
+- Днём он показывает. Быстро, без пояснений, как будто проверяет, успеваете ли вы. На середине останавливается.
+  en: In the daytime he shows you. Fast, with no explanations, as if checking whether you keep up. Halfway through he stops.
+gena [tired]: Ну, в общем, как-то так. Дальше там уже зависит от обстоятельств, но можно у меня спросить "как?", я расскажу.
+  en: I've shown this to people before. A whole department. Then they managed just fine without me.
+* Гена, ты же знаешь что такое бутылочное горлышко, давай хотя бы статью напишем на вики? -> reassure
+  en: They won't manage without you here.
+* Погоди, от каких обстоятельств, это же бэкап просто? Там место чтоль заканчивается? -> then_what
+  en: And what happened then?
+* (Промолчать и ждать объяснений дальше.) -> watch
+  en: (Say nothing and keep watching.)
+
+-- reassure
+gena [neutral]: Угу.
+  en: Uh-huh.
+- Он закрывает терминал. Вторую половину вы так и не увидели.
+  en: He closes the terminal. You never get to see the second half.
+> flag gena_night_shown
+-> end
+
+-- then_what
+gena [neutral]: По-разному это по-разному, иногда место заканчивается, иногда диски отваливаются, бывает что сеть сбоит, приходится заново запускать...
+  en: Then nothing.
+- Он возвращается к экрану и показывает вторую половину более вдумчиво.
+  en: He turns back to the screen and shows you the second half, slower this time.
+> flag gena_night_shown
+> reveal gena drive
+-> end
+
+-- watch
+- Он молчит, вы молчите. Вторую половину он показывает сам, медленнее, и в конце впервые оборачивается: «Понятно?»
+  en: He's silent, you're silent. He shows the second half on his own, slower, and at the end turns round for the first time: "Got it?"
+> flag gena_night_shown
+> trust gena +0.5
+-> end
+
+-- pair_dima
+gena [annoyed]: Нечего там смотреть. Там всё на соплях, надо бы переделать всё.
+  en: Nothing to see there. It's all held together with tape.
+{if here alex} - Алексей, не поднимая головы: «Вот именно».
+  en: Alex, without looking up: "Exactly."
+* Тем более. Пусть хоть кто-то знает, где сопли. -> pair_insist
+  en: All the more reason. Let someone know where the tape is.
+* Тогда покажи мне. -> show_me
+  en: Then show me.
+* Как знаешь. -> end
+  en: Suit yourself.
+
+-- pair_insist
+gena [neutral]: Как скажешь.
+  en: Your call.
+- Дима приходит к Гене с блокнотом и тремя ручками разного цвета. Гена смотрит на ручки дольше, чем на Диму.
+  en: Dima comes over to Gena with a notebook and three pens in different colours. Gena looks at the pens longer than at Dima.
+> flag gena_night_pair
+> mood gena -0.5
+> mood dima +0.5
+-> end
+
+-- alex_review
+alex [sarcastic]: Без описаний, «не трогать». Классика.
+  en: Vim, no descriptions, "don't touch". Classic.
+- Через десять минут:
+  en: Ten minutes later:
+alex [neutral]: Хотя бэкап он нормально починил. Я бы туда не полез.
+  en: Though he fixed the backup properly. I wouldn't have gone near it.
+* (Переслать Гене слова Алексея.) -> forward
+  en: (Forward Alex's words to Gena.)
+* (Оставить при себе.) -> end
+  en: (Keep it to yourself.)
+
+-- forward
+gena [neutral]: Угу.
+  en: Uh-huh.
+- Вечером под коммитом в 04:05 впервые появляется описание. Одна строчка, но всё-таки.
+  en: In the evening the 04:05 commit gets a description for the first time. One line, but still.
+> mood gena +0.5
+> flag gena_night_alex
+-> end
+
+-- thanks
+gena [neutral]: Не за что.
+  en: Don't mention it.
+- Следующей ночью бот снова пишет в чат. В 02:50.
+  en: The next night the bot posts in the chat again. At 02:50.
+> energy gena -1
 -> end
 
 -- order
