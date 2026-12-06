@@ -727,6 +727,7 @@ async function openScheme(id, main) {
     <div class="scheme">
       <div class="bar">
         ${viewTabs(id, "scheme")}
+        ${doneAllButton("scene:" + id)}
         <b class="scene-id" title="id сцены">${esc(S.scene.id)}</b><span class="key">${esc(S.scene.file)}</span>
         <span id="probsum" class="probsum"></span>
         <span id="state" class="state"></span>

@@ -6,6 +6,8 @@ It opens http://127.0.0.1:8765 and writes straight back into the game's files:
   data/dialogues/*.dlg   story scenes (the line's text and its en: translation)
   teamlead/locale.gd     chat events, talks, reactions, interface (the "ru" and "en" tables)
   data/*.tsv             task and improvement texts (the *_ru / *_en columns)
+Every text carries "ch", the chapters it's met in ("1".."4", "endless"): story scenes and tasks say so in
+their own files, the rest comes from data/text_chapters.json (tools/text_chapters.gd).
 Notes and "done" marks live in data/text_notes.json. Standard library only; listens on this machine only.
 The scheme editor (a scene as a map of branches) reads and writes whole scenes through scenes.py.
 """
@@ -25,6 +27,9 @@ HERE = Path(__file__).resolve().parent
 DLG_DIR = ROOT / "data" / "dialogues"
 LOCALE = ROOT / "teamlead" / "locale.gd"
 NOTES = ROOT / "data" / "text_notes.json"
+# Where each text is met: written by tools/text_chapters.gd (bots play runs and note what went on screen).
+SEEN = ROOT / "data" / "text_chapters.json"
+STORY_CHAPTERS = ["1", "2", "3", "4"]
 PORT = 8765
 
 PEOPLE = ["alex", "vika", "dima", "gena", "taras", "boss", "marina", "boris", "stas", "olga", "oleg", "palych", "buyer", "you"]
@@ -233,7 +238,8 @@ def parse_tsv(path):
             en = cols[head.index(field + "_en")]
             if ru or en:
                 items.append({"id": "tsv:%s:%s:%s" % (path.name, cols[0], field), "kind": field, "who": cols[head.index("from")] if "from" in head else "",
-                              "ru": ru, "en": en, "group": "%s / %s" % (path.stem, cols[0])})
+                              "ru": ru, "en": en, "group": "%s / %s" % (path.stem, cols[0]),
+                              "row": cols[0], "chapter": cols[head.index("chapter")] if "chapter" in head else ""})
     return items
 
 
@@ -259,6 +265,46 @@ def save_tsv(item_id, lang, old, new):
     raise ValueError("строка не найдена")
 
 
+# ---------- chapters ----------
+
+WHEN_CH_RE = re.compile(r"\bchapter (\d)(?:-(\d))?")
+
+
+def scene_chapters(scene, seen):
+    """A story scene's chapters from its when: line; a talk is met in every chapter (its own story, the thread
+    topic, from chapter two; talks for newcomers, from chapter two and in the endless run). Plus wherever bots met it."""
+    out = set(seen.get("scene:" + scene["id"], []))
+    talk = any(m.startswith("topic:") for m in scene["meta"])
+    for m in scene["meta"]:
+        if m.startswith("when:"):
+            w = WHEN_CH_RE.search(m)
+            if w:
+                a, b = int(w.group(1)), int(w.group(2) or w.group(1))
+                out |= {str(c) for c in range(a, b + 1)}
+    if talk:
+        if scene["id"].startswith("talk_any_"):
+            out |= {"2", "3", "4", "endless"}
+        elif re.search(r"_thread\d*$", scene["id"]):
+            out |= {"2", "3", "4"}
+        else:
+            out |= set(STORY_CHAPTERS)
+    return sorted(out)
+
+
+def table_chapters(item, seen):
+    """A task's chapter column ("*" is every chapter of the story), and wherever bots saw its name or request."""
+    out = set()
+    c = item.get("chapter", "")
+    if c == "*":
+        out |= set(STORY_CHAPTERS)
+    elif c.isdigit():
+        out.add(str(max(1, int(c))))
+    row = item["row"]
+    for key in ("taskname." + row, "task.%s.ask" % row, "up.%s.name" % row, "up.%s.about" % row):
+        out |= set(seen.get(key, []))
+    return sorted(out)
+
+
 # ---------- everything together ----------
 
 def collect():
@@ -266,18 +312,25 @@ def collect():
     names = {p: ru.get("name.%s.nom" % p, p) for p in PEOPLE}
     names["you"] = "Вы"
     names[""] = ""
+    seen = json.loads(SEEN.read_text(encoding="utf-8")) if SEEN.exists() else {}
     scenes = []
     for path in sorted(DLG_DIR.glob("*.dlg")):
         scenes += parse_dlg(path)
+    for scene in scenes:
+        scene["ch"] = scene_chapters(scene, seen)
     groups = {}
     for k in order:
         g = _locale_group(k)
-        groups.setdefault(g, []).append({"id": "loc:" + k, "key": k, "who": _speaker(k), "ru": ru.get(k, ""), "en": en.get(k, "")})
+        groups.setdefault(g, []).append({"id": "loc:" + k, "key": k, "who": _speaker(k), "ru": ru.get(k, ""), "en": en.get(k, ""),
+                                         "ch": sorted(seen.get(k, []))})
     tables = []
     for path in sorted((ROOT / "data").glob("*.tsv")):
         tables += parse_tsv(path)
+    for it in tables:
+        it["ch"] = table_chapters(it, seen)
     notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
-    return {"names": names, "scenes": scenes, "locale": groups, "tables": tables, "notes": notes, "emotions": EMOTIONS}
+    return {"names": names, "scenes": scenes, "locale": groups, "tables": tables, "notes": notes, "emotions": EMOTIONS,
+            "seen_at": int(SEEN.stat().st_mtime) if SEEN.exists() else 0}
 
 
 EMOTIONS = ["", "neutral", "happy", "excited", "annoyed", "angry", "tired", "sad", "worried", "embarrassed", "sarcastic"]
@@ -343,6 +396,21 @@ def migrate_notes():
     NOTES.write_text(json.dumps(notes, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
 
+def save_done_all(ids, done):
+    """The "checked it all" switch of a scene or group: every line in it marked done, or none, notes kept."""
+    notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
+    for item_id in ids:
+        entry = dict(notes.get(item_id, {}))
+        entry.pop("done", None)
+        if done:
+            entry["done"] = True
+        if entry:
+            notes[item_id] = entry
+        else:
+            notes.pop(item_id, None)
+    NOTES.write_text(json.dumps(notes, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
 def save_note(item_id, note, done):
     notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
     entry = {k: v for k, v in (("note", note.strip()), ("done", bool(done))) if v}
@@ -405,6 +473,8 @@ class Handler(BaseHTTPRequestHandler):
                 save(body["id"], body["lang"], body["old"], body["new"])
             elif self.path == "/api/note":
                 save_note(body["id"], body.get("note", ""), body.get("done", False))
+            elif self.path == "/api/done_all":
+                save_done_all(list(body["ids"]), bool(body["done"]))
             elif self.path == "/api/scene/check":
                 return self._send(200, json.dumps(sc.check_scene(body["scene"], flags=sc.flag_map()), ensure_ascii=False))
             elif self.path == "/api/scene/save":

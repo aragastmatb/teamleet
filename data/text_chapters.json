@@ -1,0 +1,6315 @@
+{
+ "absent.life_label": [
+  "endless"
+ ],
+ "absent.sick": [
+  "1",
+  "2"
+ ],
+ "absent.sick_label": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ach.beat_taras.name": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.beat_taras.text": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.clean_period.name": [
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.clean_period.text": [
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.clean_week.name": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ach.clean_week.text": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ach.first_period.name": [
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.first_period.text": [
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.got": [
+  "2",
+  "3",
+  "4"
+ ],
+ "ach.self_org.name": [
+  "3",
+  "4"
+ ],
+ "ach.self_org.text": [
+  "3",
+  "4"
+ ],
+ "ach.taras_streak.name": [
+  "4"
+ ],
+ "ach.taras_streak.text": [
+  "4"
+ ],
+ "adizes.boss.A": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "adizes.boss.E": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "adizes.boss.I": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.boss.P": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "adizes.boss.X": [
+  "4",
+  "endless"
+ ],
+ "adizes.legend": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.administrator.text": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.administrator.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.combo.text": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.combo.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.entrepreneur.text": [
+  "1",
+  "endless"
+ ],
+ "adizes.type.entrepreneur.title": [
+  "1",
+  "endless"
+ ],
+ "adizes.type.integrator.text": [
+  "2"
+ ],
+ "adizes.type.integrator.title": [
+  "2"
+ ],
+ "adizes.type.producer.text": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "adizes.type.producer.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "again": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "answer_first": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "assign.say": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "attention_tip": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "bank.baltic": [
+  "2",
+  "3",
+  "4"
+ ],
+ "bank.fjord": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "bank.harbor": [
+  "3",
+  "4"
+ ],
+ "bank.meridian": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "bank.pacific": [
+  "3",
+  "4"
+ ],
+ "bank.till": [
+  "3",
+  "4"
+ ],
+ "board.empty": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "board.inbox": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "boss.clean_week": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "budget.arg.clean": [
+  "1",
+  "3"
+ ],
+ "budget.arg.race": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.args": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.ask.lots": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.ask.more": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.ask.take": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "budget.hint": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.no_args": [
+  "1",
+  "3"
+ ],
+ "budget.offer": [
+  "1",
+  "2",
+  "3"
+ ],
+ "budget.sla": [
+  "3"
+ ],
+ "budget.take": [
+  "2",
+  "3",
+  "4"
+ ],
+ "cat.infra": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "cat.pipelines": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "cat.portal": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "cat.support": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chapter.deal.goal": [
+  "3"
+ ],
+ "chapter.deal.name": [
+  "3",
+  "4"
+ ],
+ "chapter.next": [
+  "1",
+  "2",
+  "3"
+ ],
+ "chapter.probation.name": [
+  "1"
+ ],
+ "chapter.results": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "chapter.round_a.goal": [
+  "1"
+ ],
+ "chapter.round_a.name": [
+  "1",
+  "2"
+ ],
+ "chapter.round_b.goal": [
+  "2"
+ ],
+ "chapter.round_b.name": [
+  "2",
+  "3"
+ ],
+ "chapter.title": [
+  "1",
+  "2",
+  "3"
+ ],
+ "chapter_short": [
+  "2",
+  "3",
+  "4"
+ ],
+ "chat.card": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chat.empty": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chat.general": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chip_again": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chip_chain": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chip_involved": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "chip_key": [
+  "2",
+  "3",
+  "4"
+ ],
+ "chip_letter": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "chip_sla": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "coach.answer": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "coach.assign": [
+  "1",
+  "endless"
+ ],
+ "coach.budget": [
+  "2"
+ ],
+ "coach.candidates": [
+  "1",
+  "endless"
+ ],
+ "coach.evening": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "coach.fold": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "coach.haggle": [
+  "1",
+  "endless"
+ ],
+ "coach.letter": [
+  "1",
+  "endless"
+ ],
+ "coach.midday": [
+  "1",
+  "endless"
+ ],
+ "coach.ok": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "coach.review": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "coach.standup": [
+  "1",
+  "endless"
+ ],
+ "coach.start_work": [
+  "1",
+  "endless"
+ ],
+ "convo.choice.end.interview": [
+  "3"
+ ],
+ "convo.choice.end.talk": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.choice.end.talk.over": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.end.talk": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.group.act": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.group.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.left": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "convo.log.interview": [
+  "3"
+ ],
+ "convo.log.talk": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "cost_overtime": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.1": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.10": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.11": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.12": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.13": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.14": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.15": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.16": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.17": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.18": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.19": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "day.2": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.20": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "day.3": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.4": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.5": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.6": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.7": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.8": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "day.9": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "deal.ok": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "decline.open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "decline_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "done.strip": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "done.strip_late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "draft.hint": [
+  "endless"
+ ],
+ "draft.pick": [
+  "endless"
+ ],
+ "draft.picked": [
+  "endless"
+ ],
+ "draft.reroll": [
+  "endless"
+ ],
+ "draft.start": [
+  "endless"
+ ],
+ "draft.sum": [
+  "endless"
+ ],
+ "draft.title": [
+  "endless"
+ ],
+ "drive.craft": [
+  "3",
+  "4"
+ ],
+ "drive.growth": [
+  "1"
+ ],
+ "drive.peace": [
+  "3"
+ ],
+ "due.days": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "due.late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "due.today": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "due.tomorrow": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "emo.angry": [
+  "2"
+ ],
+ "emo.annoyed": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.embarrassed": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.excited": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.happy": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.neutral": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.sad": [
+  "1",
+  "3",
+  "4"
+ ],
+ "emo.sarcastic": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "emo.tired": [
+  "1",
+  "2",
+  "4"
+ ],
+ "emo.worried": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "end_day": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ending.bankrupt.text": [
+  "2"
+ ],
+ "ending.bankrupt.title": [
+  "2"
+ ],
+ "ending.burned_out.text": [
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ending.burned_out.title": [
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "ending.optimized.text": [
+  "4"
+ ],
+ "ending.optimized.title": [
+  "4"
+ ],
+ "ending.puppeteer.text": [
+  "1"
+ ],
+ "ending.puppeteer.title": [
+  "1"
+ ],
+ "ending.round_a_partial.text": [
+  "2"
+ ],
+ "ending.round_a_partial.title": [
+  "2"
+ ],
+ "ending.round_b_pass.text": [
+  "3"
+ ],
+ "ending.round_b_pass.title": [
+  "3"
+ ],
+ "ending.stayed_lead.text": [
+  "4"
+ ],
+ "ending.stayed_lead.title": [
+  "4"
+ ],
+ "ending.team_gone.text": [
+  "1",
+  "2"
+ ],
+ "ending.team_gone.title": [
+  "1",
+  "2"
+ ],
+ "ending.team_gone_run.text": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "ending.team_gone_run.title": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "energy.drained": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "energy.fresh": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "energy.ok": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "energy.tired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.alex_offer.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_offer.choice.let_go": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_offer.choice.promise": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_offer.choice.terms": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_tired.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_tired.choice.dayoff": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_tired.choice.hold_on": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.alex_vika_clash.ask": [
+  "1"
+ ],
+ "event.alex_vika_clash.ask2": [
+  "1"
+ ],
+ "event.alex_vika_clash.choice.both": [
+  "1"
+ ],
+ "event.alex_vika_clash.choice.side_alex": [
+  "1"
+ ],
+ "event.alex_vika_clash.choice.side_vika": [
+  "1"
+ ],
+ "event.alex_vika_clash.choice.stay_out": [
+  "1"
+ ],
+ "event.alex_vika_clash.stay_out.reply": [
+  "1"
+ ],
+ "event.boris_drunk.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boris_drunk.choice.irina": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boris_drunk.choice.refuse": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boris_drunk.choice.take": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boris_drunk.refuse.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_deadline.ask": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_deadline.choice.warn": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_deadline.choice.yes": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_deadline.yes.reply": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_details.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_details.choice.call_owner": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_details.choice.dodge": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_details.choice.improvise": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_details.cover": [
+  "2"
+ ],
+ "event.boss_details.dodge.reply": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_details.dodge.reply_bad": [
+  "1"
+ ],
+ "event.boss_details.reveal.alex": [
+  "1",
+  "2"
+ ],
+ "event.boss_details.reveal.gena": [
+  "1"
+ ],
+ "event.boss_details.reveal.vika": [
+  "1"
+ ],
+ "event.boss_dump.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_dump.choice.refuse": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_dump.choice.take": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_dump.take.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_show.alone.reply": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_show.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_show.choice.alone": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_show.choice.with_owner": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_show.heard": [
+  "1"
+ ],
+ "event.boss_show.with_owner.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.ask.w0": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.ask.w1": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_visit.ask.w2": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.ask.w3": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.boss_visit.choice.contractor": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.delay": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.leave": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.mention": [
+  "1",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.show": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.status": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.choice.warn": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.delay.no": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.boss_visit.leave.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.status.again": [
+  "4"
+ ],
+ "event.boss_visit.status.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.boss_visit.warn.reply": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.chaos_meeting.ask": [
+  "4",
+  "endless"
+ ],
+ "event.chaos_meeting.choice.all_go": [
+  "4"
+ ],
+ "event.chaos_meeting.choice.later": [
+  "4"
+ ],
+ "event.chaos_meeting.choice.me_only": [
+  "4"
+ ],
+ "event.chaos_meeting.later.reply": [
+  "4",
+  "endless"
+ ],
+ "event.chapter_intro.choice.ok": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.chapter_intro.deal": [
+  "4"
+ ],
+ "event.chapter_intro.deal.keys": [
+  "4"
+ ],
+ "event.chapter_intro.ok.reply": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.chapter_intro.round_a": [
+  "2"
+ ],
+ "event.chapter_intro.round_a.keys": [
+  "2"
+ ],
+ "event.chapter_intro.round_b": [
+  "3"
+ ],
+ "event.chapter_intro.round_b.keys": [
+  "3"
+ ],
+ "event.comp_bad_data.as_is.reply": [
+  "2",
+  "3"
+ ],
+ "event.comp_bad_data.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_bad_data.choice.as_is": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_bad_data.choice.clean": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_bad_data.choice.together": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_bad_data.clean.pass": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_client_changes.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_client_changes.choice.ignore": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_client_changes.choice.negotiate": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_client_changes.choice.redo": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_client_changes.ignore.reply": [
+  "1",
+  "4"
+ ],
+ "event.comp_client_changes.redo.reply": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_conflict.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_conflict.choice.escalate": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_conflict.choice.mediate": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_conflict.choice.owner_handles": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_conflict.owner_handles.fail": [
+  "1",
+  "2"
+ ],
+ "event.comp_conflict.owner_handles.pass": [
+  "1",
+  "3"
+ ],
+ "event.comp_legacy_bug.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_legacy_bug.choice.fix": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_legacy_bug.choice.hack": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_legacy_bug.choice.together": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_legacy_bug.fix.pass": [
+  "1",
+  "4"
+ ],
+ "event.comp_legacy_bug.hack.reply": [
+  "2",
+  "3"
+ ],
+ "event.comp_missing_docs.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_missing_docs.choice.corners": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_missing_docs.choice.dig": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_missing_docs.choice.together": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_missing_docs.corners.reply": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.comp_missing_docs.dig.pass": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_needs_access.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_needs_access.choice.escalate": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_needs_access.choice.wait": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_needs_access.escalate.reply": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_no_reply.ask": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_no_reply.choice.push": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_no_reply.choice.wait": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_no_reply.choice.you_call": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "event.comp_no_reply.wait.reply": [
+  "1",
+  "3"
+ ],
+ "event.comp_old_system.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_old_system.choice.ask_gena": [
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_old_system.choice.corners": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_old_system.choice.manual": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_old_system.corners.reply": [
+  "2",
+  "endless"
+ ],
+ "event.comp_old_system.manual.reply": [
+  "1",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.choice.dig": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.choice.restart": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.choice.together": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.dig.pass": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.comp_one_user_bug.restart.reply": [
+  "2"
+ ],
+ "event.comp_scope_creep.accept.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_scope_creep.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_scope_creep.choice.accept": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_scope_creep.choice.deadline": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.comp_scope_creep.choice.push_back": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.choice.apologize": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.choice.blame": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.choice.shrug": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.escalated": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.complaint.shrug.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.conflict.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.conflict.choice.ignore": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.conflict.choice.mediate": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.conflict.choice.split": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.conflict.ignore.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.ask.blame": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.ask.own": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.choice.let_go": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.choice.scold": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.choice.talk": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.deal.let_go.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.boss_no.no": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.boss_no.ok": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.choice.boss_no": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.choice.irina": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.choice.keep": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.choice.later": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.choice.not_ours": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.irina.no": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.irina.ok": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.decline.keep.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.later.reply.boris": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.decline.later.reply.marina": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.decline.later.reply.olga": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.later.reply.stas": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.later.reply.taras": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.not_ours.reply.boris": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.not_ours.reply.marina": [
+  "3",
+  "4"
+ ],
+ "event.decline.not_ours.reply.olga": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.not_ours.reply.stas": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.decline.not_ours.reply.taras": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.dima_bored.ask": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.dima_bored.choice.pair_alex": [
+  "1",
+  "3"
+ ],
+ "event.dima_bored.choice.study": [
+  "1",
+  "3"
+ ],
+ "event.dima_bored.choice.wait": [
+  "1",
+  "3"
+ ],
+ "event.dima_mistake.ask": [
+  "1"
+ ],
+ "event.dima_mistake.choice.help": [
+  "1"
+ ],
+ "event.dima_mistake.choice.ignore": [
+  "1"
+ ],
+ "event.dima_mistake.choice.redo": [
+  "1"
+ ],
+ "event.dima_mistake.ignore.reply": [
+  "1"
+ ],
+ "event.dima_question.ask.deploy": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.dima_question.ask.logs": [
+  "2"
+ ],
+ "event.dima_question.choice.ask_gena": [
+  "1",
+  "2"
+ ],
+ "event.dima_question.choice.explain": [
+  "1",
+  "2"
+ ],
+ "event.dima_question.choice.focus": [
+  "1",
+  "2"
+ ],
+ "event.dima_question.choice.write_down": [
+  "1",
+  "2"
+ ],
+ "event.friday_deploy.allow.reply": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.friday_deploy.ask": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.friday_deploy.choice.allow": [
+  "1",
+  "endless"
+ ],
+ "event.friday_deploy.choice.forbid": [
+  "1",
+  "endless"
+ ],
+ "event.friday_deploy.choice.on_call": [
+  "1",
+  "endless"
+ ],
+ "event.gena_forgot.ask": [
+  "1",
+  "2"
+ ],
+ "event.gena_forgot.ask2": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.gena_forgot.choice.first": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.gena_forgot.choice.myself": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.gena_forgot.choice.take_back": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.intervene.choice.help_not_mine": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.intervene.choice.help_stuck": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.choice.help_swamped": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.choice.help_tired": [
+  "2"
+ ],
+ "event.intervene.choice.leave": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.choice.reassign": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.helped.not_mine": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.intervene.helped.stuck": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.intervene.helped.swamped": [
+  "1",
+  "3",
+  "endless"
+ ],
+ "event.intervene.take_over.hurt": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.take_over.hurt.alex": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "event.intervene.take_over.hurt.dima": [
+  "1",
+  "2"
+ ],
+ "event.intervene.take_over.hurt.vika": [
+  "1",
+  "2",
+  "3"
+ ],
+ "event.intervene.take_over.relief": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.trust.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.why.almost": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.why.not_mine": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "event.intervene.why.on_track": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.why.stuck": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.why.swamped": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.intervene.why.tired": [
+  "2"
+ ],
+ "event.interview.choice.drive": [
+  "3"
+ ],
+ "event.interview.choice.last_job": [
+  "3"
+ ],
+ "event.interview.choice.not_want": [
+  "3"
+ ],
+ "event.interview.choice.overtime": [
+  "3"
+ ],
+ "event.interview.choice.task": [
+  "3"
+ ],
+ "event.interview.choice.team": [
+  "3"
+ ],
+ "event.interview.choice.tech": [
+  "3"
+ ],
+ "event.layoff_order.ask": [
+  "3"
+ ],
+ "event.layoff_order.choice.accept": [
+  "3"
+ ],
+ "event.layoff_order.choice.fight": [
+  "3"
+ ],
+ "event.marina_warns.ask.dima": [
+  "1",
+  "3"
+ ],
+ "event.marina_warns.ask.vika": [
+  "1"
+ ],
+ "event.marina_warns.dismiss.reply": [
+  "1",
+  "3",
+  "endless"
+ ],
+ "event.offer.choice.go": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.offer.choice.not_now": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.offer.not_now.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.offer_polish.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.offer_shortcut.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.probation.ask": [
+  "1"
+ ],
+ "event.probation.ask2": [
+  "1"
+ ],
+ "event.probation.choice.ok": [
+  "1"
+ ],
+ "event.probation.ok.reply": [
+  "1"
+ ],
+ "event.probation.taste.A": [
+  "1"
+ ],
+ "event.probation.taste.P": [
+  "1"
+ ],
+ "event.stayed_late.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.stayed_late.choice.ignore": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.stayed_late.choice.send_home": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.stayed_late.choice.stay_with": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.stayed_late.ignore.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.stayed_late.story": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "event.taras_brag.ask": [
+  "1",
+  "endless"
+ ],
+ "event.taras_brag.choice.noted": [
+  "1",
+  "endless"
+ ],
+ "event.taras_brag.choice.who_did": [
+  "1",
+  "endless"
+ ],
+ "event.taras_brag.noted.reply": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.vika_raise.ask": [
+  "1"
+ ],
+ "event.vika_raise.choice.not_yet": [
+  "1"
+ ],
+ "event.vika_raise.choice.promise": [
+  "1"
+ ],
+ "event.vika_raise.not_yet.reply": [
+  "1"
+ ],
+ "event.vika_rising.ask": [
+  "4"
+ ],
+ "event.vika_rising.ok.reply": [
+  "4"
+ ],
+ "event.vika_takes_task.ask": [
+  "1",
+  "2"
+ ],
+ "event.vika_takes_task.choice.give": [
+  "1",
+  "2"
+ ],
+ "event.vika_takes_task.choice.refuse": [
+  "1",
+  "2"
+ ],
+ "event.weekend_fire.ask": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.weekend_fire.choice.blame": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.weekend_fire.choice.own": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.weekend_fire.choice.postmortem": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "event.weekend_fire.story": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "from": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "gone_label": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "hire.answer.drive.hire_plodder": [
+  "3"
+ ],
+ "hire.answer.last_job.plodder": [
+  "3"
+ ],
+ "hire.answer.not_want.hire_plodder": [
+  "3"
+ ],
+ "hire.answer.overtime.plodder": [
+  "3"
+ ],
+ "hire.answer.task.hire_plodder": [
+  "3"
+ ],
+ "hire.answer.team.plodder": [
+  "3"
+ ],
+ "hire.answer.tech.2": [
+  "3"
+ ],
+ "hire.cv": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "hire.interview.hello": [
+  "3"
+ ],
+ "hire.section": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "hire.task.2": [
+  "3"
+ ],
+ "idle.alex": [
+  "1",
+  "2",
+  "3"
+ ],
+ "idle.dima": [
+  "1",
+  "2"
+ ],
+ "idle.gena": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "intent.back_off": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intent.boss": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intent.flatter": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intent.honest": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intent.order": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intent.promise": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intervene.open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "intervene_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "key.ahead": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "key.bad": [
+  "1"
+ ],
+ "key.good": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "key.late": [
+  "1",
+  "2",
+  "3"
+ ],
+ "key.open": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "keys_short": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "know.drive": [
+  "1",
+  "3",
+  "4"
+ ],
+ "know.skill": [
+  "3",
+  "4"
+ ],
+ "late_preview": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "letter.go": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "letter.hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "letter.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "letter.waits": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "level.0": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "level.1": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "level.2": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "level.3": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "level.4": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "log.morning": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "me_profile.architect": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "me_profile.manager": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "me_profile.techie": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "menu.about": [
+  "1",
+  "endless"
+ ],
+ "menu.button": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "menu.continue": [
+  "1",
+  "endless"
+ ],
+ "menu.new": [
+  "1",
+  "endless"
+ ],
+ "menu.quit": [
+  "1",
+  "endless"
+ ],
+ "menu.settings": [
+  "1",
+  "endless"
+ ],
+ "menu.story_dev": [
+  "1",
+  "endless"
+ ],
+ "moment.evening": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "moment.midday": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "moment.morning": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "money.asks": [
+  "endless"
+ ],
+ "money.budget": [
+  "1",
+  "endless"
+ ],
+ "money.open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "money.split": [
+  "2",
+  "3",
+  "4"
+ ],
+ "mood.angry": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "mood.down": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "mood.good": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "mood.happy": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "mood.neutral": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.alex.acc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.alex.dat": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.alex.gen": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.alex.ins": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.alex.nom": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.boris.dat": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.boris.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.boss.ins": [
+  "3",
+  "4"
+ ],
+ "name.boss.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.buyer.ins": [
+  "4"
+ ],
+ "name.buyer.nom": [
+  "4"
+ ],
+ "name.dima.acc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.dima.dat": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.dima.gen": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.dima.ins": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.dima.nom": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.gena.acc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.gena.dat": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.gena.gen": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.gena.ins": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.gena.nom": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.hire1.acc": [
+  "endless"
+ ],
+ "name.hire1.dat": [
+  "endless"
+ ],
+ "name.hire1.gen": [
+  "endless"
+ ],
+ "name.hire1.ins": [
+  "endless"
+ ],
+ "name.hire1.nom": [
+  "1",
+  "endless"
+ ],
+ "name.hire10.nom": [
+  "2"
+ ],
+ "name.hire11.nom": [
+  "2",
+  "endless"
+ ],
+ "name.hire12.nom": [
+  "2"
+ ],
+ "name.hire13.nom": [
+  "2",
+  "3"
+ ],
+ "name.hire14.nom": [
+  "3"
+ ],
+ "name.hire15.nom": [
+  "3"
+ ],
+ "name.hire17.nom": [
+  "3"
+ ],
+ "name.hire19.nom": [
+  "4"
+ ],
+ "name.hire2.acc": [
+  "endless"
+ ],
+ "name.hire2.dat": [
+  "endless"
+ ],
+ "name.hire2.gen": [
+  "endless"
+ ],
+ "name.hire2.ins": [
+  "endless"
+ ],
+ "name.hire2.nom": [
+  "1",
+  "endless"
+ ],
+ "name.hire20.nom": [
+  "4"
+ ],
+ "name.hire21.nom": [
+  "4"
+ ],
+ "name.hire24.nom": [
+  "4"
+ ],
+ "name.hire25.nom": [
+  "4"
+ ],
+ "name.hire3.acc": [
+  "endless"
+ ],
+ "name.hire3.dat": [
+  "endless"
+ ],
+ "name.hire3.gen": [
+  "endless"
+ ],
+ "name.hire3.ins": [
+  "endless"
+ ],
+ "name.hire3.nom": [
+  "1",
+  "endless"
+ ],
+ "name.hire4.acc": [
+  "endless"
+ ],
+ "name.hire4.dat": [
+  "endless"
+ ],
+ "name.hire4.gen": [
+  "endless"
+ ],
+ "name.hire4.ins": [
+  "endless"
+ ],
+ "name.hire4.nom": [
+  "1",
+  "endless"
+ ],
+ "name.hire5.acc": [
+  "endless"
+ ],
+ "name.hire5.dat": [
+  "endless"
+ ],
+ "name.hire5.gen": [
+  "endless"
+ ],
+ "name.hire5.ins": [
+  "endless"
+ ],
+ "name.hire5.nom": [
+  "1",
+  "endless"
+ ],
+ "name.hire6.acc": [
+  "endless"
+ ],
+ "name.hire6.dat": [
+  "endless"
+ ],
+ "name.hire6.gen": [
+  "endless"
+ ],
+ "name.hire6.ins": [
+  "endless"
+ ],
+ "name.hire6.nom": [
+  "endless"
+ ],
+ "name.hire7.nom": [
+  "2"
+ ],
+ "name.hire8.nom": [
+  "2"
+ ],
+ "name.hire9.nom": [
+  "endless"
+ ],
+ "name.marina.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.oleg.ins": [
+  "1"
+ ],
+ "name.oleg.nom": [
+  "1"
+ ],
+ "name.olga.dat": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.olga.ins": [
+  "1"
+ ],
+ "name.olga.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.palych.ins": [
+  "3"
+ ],
+ "name.palych.nom": [
+  "3"
+ ],
+ "name.stas.dat": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.stas.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.taras.ins": [
+  "2",
+  "3",
+  "4"
+ ],
+ "name.taras.nom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "name.vika.acc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.vika.dat": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.vika.gen": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.vika.ins": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "name.vika.nom": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "nav.boss_later": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "nav.boss_seen": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "nav.clients": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "needs_weight": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "next_day": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "object.alex.hates": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "object.alex.overload": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "object.any.mood": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "object.any.overload": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "object.any.rush": [
+  "endless"
+ ],
+ "object.any.tired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "object.any.weak": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "object.gena.hates": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "object.gena.rush": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "object.gena.weak": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "object.hire.hates": [
+  "endless"
+ ],
+ "object.vika.hates": [
+  "1",
+  "2",
+  "3"
+ ],
+ "object.vika.weak": [
+  "2",
+  "3",
+  "4"
+ ],
+ "objection_hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "objection_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "owner.outside": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "penalty.boss.card": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "penalty.call.card": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "penalty.debt.card": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "penalty.incident.card": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "penalty.money.card": [
+  "4",
+  "endless"
+ ],
+ "period.results": [
+  "endless"
+ ],
+ "period.survived": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "period_short": [
+  "endless"
+ ],
+ "persuade.back_off.reply": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "persuade.promise_again": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "pick.unknown": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "promoted.no": [
+  "1"
+ ],
+ "promoted.yes": [
+  "1"
+ ],
+ "public": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "quit.alex": [
+  "1",
+  "3"
+ ],
+ "quit.dima": [
+  "1",
+  "2",
+  "3"
+ ],
+ "quit.gena": [
+  "1",
+  "2",
+  "3"
+ ],
+ "quit.hire": [
+  "endless"
+ ],
+ "quit.vika": [
+  "1",
+  "2"
+ ],
+ "quote": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "race.hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "race.label": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "race.result": [
+  "1",
+  "2",
+  "3"
+ ],
+ "react.alex.neg": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.alex.neu": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.alex.pos": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.dima.neg": [
+  "1",
+  "2",
+  "3"
+ ],
+ "react.dima.neu": [
+  "1",
+  "2",
+  "3"
+ ],
+ "react.gena.neg": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.gena.neu": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.gena.pos": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.hire.neg": [
+  "endless"
+ ],
+ "react.hire.neu": [
+  "endless"
+ ],
+ "react.hire.pos": [
+  "endless"
+ ],
+ "react.hire_stump.neg": [
+  "endless"
+ ],
+ "react.hire_stump.pos": [
+  "endless"
+ ],
+ "react.vika.neg": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.vika.neu": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "react.vika.pos": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "report.absent": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "report.keys": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "report.late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report.me": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report.next": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report.overtime": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report.row": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report.to_review": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report_hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "report_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "result.alex.good": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "result.alex.ok": [
+  "1",
+  "2",
+  "3"
+ ],
+ "result.alex.poor": [
+  "1",
+  "2",
+  "4"
+ ],
+ "result.alex.weird": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "result.dima.good": [
+  "3"
+ ],
+ "result.dima.ok": [
+  "1",
+  "2"
+ ],
+ "result.dima.poor": [
+  "2",
+  "3"
+ ],
+ "result.dima.weird": [
+  "1",
+  "2",
+  "3"
+ ],
+ "result.gena.good": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "result.gena.ok": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "result.gena.poor": [
+  "1",
+  "2"
+ ],
+ "result.gena.weird": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "result.hire.good": [
+  "endless"
+ ],
+ "result.hire.poor": [
+  "endless"
+ ],
+ "result.hire.weird": [
+  "endless"
+ ],
+ "result.hire_stump.ok": [
+  "endless"
+ ],
+ "result.vika.good": [
+  "1",
+  "2"
+ ],
+ "result.vika.ok": [
+  "1",
+  "2"
+ ],
+ "result.vika.poor": [
+  "2"
+ ],
+ "result.vika.weird": [
+  "1"
+ ],
+ "review.a.blame": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.a.own": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.boss.named": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.boss.named_again": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.boss.named_doubt": [
+  "1"
+ ],
+ "review.boss.own": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.context": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.empty": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.q.late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review.q.poor": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review_hint.endless": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "review_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "row.free": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "row.me_free": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "row.overload": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.achievements": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.best": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.no_achievements": [
+  "1",
+  "endless"
+ ],
+ "run.stat.days": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.done": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.fired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.good": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.hired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.quit": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.race_wins": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "run.stat.upgrades": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.back_off": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.boss": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.flatter": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.honest.hates": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.honest.mood": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.honest.overload": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.honest.rush": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "say.honest.tired": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "say.honest.weak": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.order": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "say.promise": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "scene:alex_hotfix": [
+  "2"
+ ],
+ "scene:alex_late": [
+  "1"
+ ],
+ "scene:alex_reports": [
+  "1"
+ ],
+ "scene:alex_snap": [
+  "3"
+ ],
+ "scene:ask_people": [
+  "3",
+  "4"
+ ],
+ "scene:dima_docs": [
+  "2"
+ ],
+ "scene:dima_found": [
+  "4"
+ ],
+ "scene:dima_grab": [
+  "3"
+ ],
+ "scene:dima_kyc": [
+  "1"
+ ],
+ "scene:echo_dima_docs": [
+  "4"
+ ],
+ "scene:echo_gena_dd": [
+  "4"
+ ],
+ "scene:echo_vika_buyer": [
+  "4"
+ ],
+ "scene:gena_night": [
+  "2"
+ ],
+ "scene:gena_parallel": [
+  "3"
+ ],
+ "scene:irina_armor": [
+  "4"
+ ],
+ "scene:mirror_credit": [
+  "4"
+ ],
+ "scene:mirror_tired": [
+  "4"
+ ],
+ "scene:palych_meet": [
+  "3"
+ ],
+ "scene:taras_drink": [
+  "2"
+ ],
+ "scene:taras_mirror": [
+  "3"
+ ],
+ "scene:taras_verdict": [
+  "4"
+ ],
+ "scene:team_tools": [
+  "1"
+ ],
+ "scene:vika_call": [
+  "1"
+ ],
+ "scene:vika_letter": [
+  "3"
+ ],
+ "scene:vika_review": [
+  "2"
+ ],
+ "setup.back": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.A": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.A.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.E": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.E.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.I": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.I.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.P": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.P.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.X": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.X.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.random": [
+  "1",
+  "endless"
+ ],
+ "setup.boss.random.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.boss_head": [
+  "1",
+  "endless"
+ ],
+ "setup.me.architect": [
+  "1",
+  "endless"
+ ],
+ "setup.me.architect.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.me.manager": [
+  "1",
+  "endless"
+ ],
+ "setup.me.manager.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.me.techie": [
+  "1",
+  "endless"
+ ],
+ "setup.me.techie.desc": [
+  "1",
+  "endless"
+ ],
+ "setup.me_head": [
+  "1",
+  "endless"
+ ],
+ "setup.run_tips_hint": [
+  "1",
+  "endless"
+ ],
+ "setup.run_tips_on": [
+  "1",
+  "endless"
+ ],
+ "setup.start": [
+  "1",
+  "endless"
+ ],
+ "setup.title": [
+  "1",
+  "endless"
+ ],
+ "sick.alex": [
+  "1",
+  "2"
+ ],
+ "sick.gena": [
+  "2"
+ ],
+ "sick.vika": [
+  "2"
+ ],
+ "sla.fined": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sla.terms": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.close": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.done": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.hint_endless": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.idle": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.pulled": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.pulled.hire_genius": [
+  "endless"
+ ],
+ "standup.pulled.hire_junior": [
+  "endless"
+ ],
+ "standup.quiet": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.ready": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.lighten": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.praise": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.praise_pull": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.rest": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.sit": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.say.take_back": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.stuck1.alex": [
+  "3"
+ ],
+ "standup.stuck2": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.stuck2.alex": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "standup.stuck2.dima": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "standup.stuck2.gena": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "standup.swamped": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.tired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "standup.title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "start_work": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "step.evening.hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "step.triage.hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "step.work.hint": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.by": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.in": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.late": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.size": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.size_guess": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.stalled": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.today": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "sticky.tomorrow": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "story.log": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "story.next": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "style.team.alex.neg": [
+  "2",
+  "3"
+ ],
+ "style.team.alex.pos": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "style.team.gena.neg": [
+  "1"
+ ],
+ "style.team.gena.pos": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "style.team.hire.pos": [
+  "endless"
+ ],
+ "style.team.vika.neg": [
+  "1"
+ ],
+ "summary.banks": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "summary.done": [
+  "1",
+  "2",
+  "3"
+ ],
+ "summary.grew": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "summary.promises": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "summary.results": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "summary.team": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "tab.chat": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "talk.listen.alex.drive": [
+  "3",
+  "4"
+ ],
+ "talk.listen.dima.drive": [
+  "1"
+ ],
+ "talk.listen.dima.infra": [
+  "3",
+  "4"
+ ],
+ "talk.listen.dima.pipelines": [
+  "3"
+ ],
+ "talk.listen.gena.drive": [
+  "3"
+ ],
+ "talk.open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "talk_button": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "task.antivirus.ask": [
+  "1"
+ ],
+ "task.api_docs.ask": [
+  "1",
+  "3",
+  "endless"
+ ],
+ "task.audit_secrets.ask": [
+  "3"
+ ],
+ "task.bank_call.ask": [
+  "endless"
+ ],
+ "task.bank_delivery@meridian.ask": [
+  "4"
+ ],
+ "task.bank_delivery@pacific.ask": [
+  "3"
+ ],
+ "task.bank_engineers@pacific.ask": [
+  "4"
+ ],
+ "task.bank_engineers@till.ask": [
+  "3"
+ ],
+ "task.bank_followup.ask": [
+  "1",
+  "2"
+ ],
+ "task.bank_scan@baltic.ask": [
+  "4"
+ ],
+ "task.bank_scan@fjord.ask": [
+  "4"
+ ],
+ "task.bank_scan@harbor.ask": [
+  "4"
+ ],
+ "task.bank_scan@meridian.ask": [
+  "1",
+  "2",
+  "4"
+ ],
+ "task.bank_sla_report@baltic.ask": [
+  "3"
+ ],
+ "task.bank_sla_report@meridian.ask": [
+  "3"
+ ],
+ "task.bank_sla_report@pacific.ask": [
+  "3"
+ ],
+ "task.boris_audit.ask": [
+  "1"
+ ],
+ "task.bus_factor.ask": [
+  "4"
+ ],
+ "task.cache_broken.ask": [
+  "2",
+  "3",
+  "4"
+ ],
+ "task.cert_expired.ask": [
+  "1",
+  "3",
+  "4",
+  "endless"
+ ],
+ "task.cert_outage.ask": [
+  "2"
+ ],
+ "task.cert_warning.ask": [
+  "1"
+ ],
+ "task.chainer_status_page.ask": [
+  "2"
+ ],
+ "task.chainer_talk.ask": [
+  "1"
+ ],
+ "task.change_freeze.ask": [
+  "4"
+ ],
+ "task.cloud_outage.ask": [
+  "2"
+ ],
+ "task.cost_per_team.ask": [
+  "endless"
+ ],
+ "task.cto_slides.ask": [
+  "endless"
+ ],
+ "task.cyrillic_branch.ask": [
+  "2"
+ ],
+ "task.dark_theme.ask": [
+  "2",
+  "endless"
+ ],
+ "task.dc_move.ask": [
+  "2",
+  "3",
+  "4"
+ ],
+ "task.dd_security.ask": [
+  "4"
+ ],
+ "task.delivery_failed.ask": [
+  "3"
+ ],
+ "task.delivery_status.ask": [
+  "3"
+ ],
+ "task.deploy_consult@kyc.ask": [
+  "1",
+  "4",
+  "endless"
+ ],
+ "task.deploy_consult@payments.ask": [
+  "2"
+ ],
+ "task.deps_audit@regulatory.ask": [
+  "3"
+ ],
+ "task.dr_drill.ask": [
+  "3"
+ ],
+ "task.env_disk@kyc.ask": [
+  "4",
+  "endless"
+ ],
+ "task.env_disk@payments.ask": [
+  "3",
+  "4"
+ ],
+ "task.env_disk@regulatory.ask": [
+  "2",
+  "4",
+  "endless"
+ ],
+ "task.fjord_openshift.ask": [
+  "1"
+ ],
+ "task.flaky_tests.ask": [
+  "endless"
+ ],
+ "task.freeze_broken.ask": [
+  "endless"
+ ],
+ "task.hotfix_bypass.ask": [
+  "1",
+  "3",
+  "4"
+ ],
+ "task.investor_brief.ask": [
+  "1",
+  "2"
+ ],
+ "task.investor_demo.ask": [
+  "2"
+ ],
+ "task.iso27001.ask": [
+  "3",
+  "4"
+ ],
+ "task.jenkins_leftovers@payments.ask": [
+  "4",
+  "endless"
+ ],
+ "task.k8s_upgrade.ask": [
+  "4",
+  "endless"
+ ],
+ "task.kyc_first_release.ask": [
+  "1",
+  "2"
+ ],
+ "task.ldap_agents.ask": [
+  "1"
+ ],
+ "task.ldap_move.ask": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "task.ldap_outage.ask": [
+  "endless"
+ ],
+ "task.ldap_plan.ask": [
+  "1"
+ ],
+ "task.load_test@kyc.ask": [
+  "2"
+ ],
+ "task.load_test@payments.ask": [
+  "2"
+ ],
+ "task.multitenancy.ask": [
+  "endless"
+ ],
+ "task.new_vpn.ask": [
+  "4"
+ ],
+ "task.newcomer_access@kyc.ask": [
+  "1"
+ ],
+ "task.newcomer_access@payments.ask": [
+  "1"
+ ],
+ "task.newcomer_access@regulatory.ask": [
+  "endless"
+ ],
+ "task.nightly_fail.ask": [
+  "2",
+  "4",
+  "endless"
+ ],
+ "task.old_jenkins_down.ask": [
+  "4"
+ ],
+ "task.onboard_kyc.ask": [
+  "1"
+ ],
+ "task.onboard_payments.ask": [
+  "2"
+ ],
+ "task.onboard_regulatory.ask": [
+  "2"
+ ],
+ "task.openshift_broken.ask": [
+  "2"
+ ],
+ "task.openshift_delivery.ask": [
+  "1"
+ ],
+ "task.pipeline_alerts.ask": [
+  "2",
+  "3"
+ ],
+ "task.pipeline_docs.ask": [
+  "4"
+ ],
+ "task.platform_okr.ask": [
+  "1"
+ ],
+ "task.portal_access.ask": [
+  "1"
+ ],
+ "task.portal_blank@kyc.ask": [
+  "1"
+ ],
+ "task.portal_blank@payments.ask": [
+  "3"
+ ],
+ "task.portal_blank@regulatory.ask": [
+  "4"
+ ],
+ "task.portal_logs_disk.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "task.portal_search.ask": [
+  "1"
+ ],
+ "task.portal_slow.ask": [
+  "2",
+  "4"
+ ],
+ "task.postgres_upgrade.ask": [
+  "2"
+ ],
+ "task.postmortem.ask": [
+  "1",
+  "3"
+ ],
+ "task.proxy_everywhere.ask": [
+  "2"
+ ],
+ "task.red_build@kyc.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "task.red_build@payments.ask": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "task.red_build@regulatory.ask": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "task.registry_full.ask": [
+  "1",
+  "3"
+ ],
+ "task.release_train.ask": [
+  "1"
+ ],
+ "task.resource_limits@kyc.ask": [
+  "2",
+  "4"
+ ],
+ "task.resource_limits@payments.ask": [
+  "3"
+ ],
+ "task.review_360.ask": [
+  "3"
+ ],
+ "task.root_cert.ask": [
+  "2"
+ ],
+ "task.runner_costs.ask": [
+  "endless"
+ ],
+ "task.runner_fleet_down.ask": [
+  "2",
+  "4"
+ ],
+ "task.runners_out.ask": [
+  "4"
+ ],
+ "task.sbom.ask": [
+  "endless"
+ ],
+ "task.second_dc.ask": [
+  "endless"
+ ],
+ "task.secrets_in_logs.ask": [
+  "1",
+  "4"
+ ],
+ "task.server_inventory.ask": [
+  "4"
+ ],
+ "task.service_pipeline@kyc.ask": [
+  "1",
+  "2",
+  "3"
+ ],
+ "task.service_pipeline@payments.ask": [
+  "4"
+ ],
+ "task.service_pipeline@regulatory.ask": [
+  "3"
+ ],
+ "task.slow_tests@kyc.ask": [
+  "3"
+ ],
+ "task.slow_tests@payments.ask": [
+  "4"
+ ],
+ "task.slow_tests@regulatory.ask": [
+  "2"
+ ],
+ "task.sso_portal.ask": [
+  "4"
+ ],
+ "task.stas_complaint.ask": [
+  "3"
+ ],
+ "task.stas_hotfix.ask": [
+  "1"
+ ],
+ "task.stas_postmortem.ask": [
+  "1"
+ ],
+ "task.taras_blocks.ask": [
+  "3"
+ ],
+ "task.taras_fasttrack.ask": [
+  "3"
+ ],
+ "task.taras_security.ask": [
+  "3"
+ ],
+ "task.team_dashboard@kyc.ask": [
+  "endless"
+ ],
+ "task.team_dashboard@regulatory.ask": [
+  "2",
+  "3",
+  "4"
+ ],
+ "task.test_env@kyc.ask": [
+  "3"
+ ],
+ "task.timesheets.ask": [
+  "3"
+ ],
+ "task.versions_page@kyc.ask": [
+  "1"
+ ],
+ "task.weekly_report.ask": [
+  "1",
+  "2",
+  "endless"
+ ],
+ "task.zerotrust.ask": [
+  "2"
+ ],
+ "task.zerotrust_lockout.ask": [
+  "2"
+ ],
+ "taskname.access_due_diligence": [
+  "2"
+ ],
+ "taskname.antivirus": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.api_docs": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.architecture_dd": [
+  "2",
+  "3"
+ ],
+ "taskname.architecture_diagram": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.artifact_cleanup": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.artifact_versions": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.attestation": [
+  "3",
+  "4"
+ ],
+ "taskname.audit_access": [
+  "3",
+  "4"
+ ],
+ "taskname.audit_log": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.audit_secrets": [
+  "3",
+  "4"
+ ],
+ "taskname.audit_trail": [
+  "3",
+  "4"
+ ],
+ "taskname.automate_report": [
+  "1",
+  "2"
+ ],
+ "taskname.banana_angry": [
+  "3"
+ ],
+ "taskname.banana_first": [
+  "3"
+ ],
+ "taskname.bank_call": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_call_report": [
+  "1"
+ ],
+ "taskname.bank_delivery@baltic": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_delivery@fjord": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_delivery@harbor": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_delivery@meridian": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_delivery@pacific": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_delivery@till": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_demo": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_engineers@baltic": [
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_engineers@fjord": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_engineers@harbor": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_engineers@meridian": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_engineers@pacific": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_engineers@till": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_env@baltic": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_env@fjord": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_env@harbor": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_env@meridian": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_env@pacific": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_env@till": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_followup": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.bank_scan@baltic": [
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_scan@fjord": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.bank_scan@harbor": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_scan@meridian": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_scan@pacific": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_scan@till": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_sla_report@baltic": [
+  "3"
+ ],
+ "taskname.bank_sla_report@fjord": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_sla_report@harbor": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_sla_report@meridian": [
+  "3",
+  "endless"
+ ],
+ "taskname.bank_sla_report@pacific": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_sla_report@till": [
+  "3",
+  "4"
+ ],
+ "taskname.bank_sso": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bank_worried@baltic": [
+  "4"
+ ],
+ "taskname.bank_worried@fjord": [
+  "4"
+ ],
+ "taskname.bank_worried@harbor": [
+  "4"
+ ],
+ "taskname.bank_worried@meridian": [
+  "4"
+ ],
+ "taskname.bank_worried@pacific": [
+  "4"
+ ],
+ "taskname.bank_worried@till": [
+  "4"
+ ],
+ "taskname.board_quarterly": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.board_slide": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.boris_ai": [
+  "2",
+  "3"
+ ],
+ "taskname.boris_ai_board": [
+  "2",
+  "3"
+ ],
+ "taskname.boris_audit": [
+  "1",
+  "2"
+ ],
+ "taskname.boris_demo_fail": [
+  "4"
+ ],
+ "taskname.boris_finale": [
+  "4"
+ ],
+ "taskname.boris_findings": [
+  "1",
+  "2"
+ ],
+ "taskname.boris_monthly": [
+  "1",
+  "2"
+ ],
+ "taskname.build_notifications": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.bus_factor": [
+  "4"
+ ],
+ "taskname.buyer_doubts": [
+  "4"
+ ],
+ "taskname.buyer_keeps": [
+  "4"
+ ],
+ "taskname.buyer_visit": [
+  "4"
+ ],
+ "taskname.cache_broken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.canary@kyc": [
+  "2",
+  "3"
+ ],
+ "taskname.canary@payments": [
+  "2"
+ ],
+ "taskname.canary@regulatory": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.cert_expired": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.cert_outage": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.cert_warning": [
+  "1",
+  "2"
+ ],
+ "taskname.chainer_roles": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.chainer_status_page": [
+  "2",
+  "endless"
+ ],
+ "taskname.chainer_talk": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.change_freeze": [
+  "4"
+ ],
+ "taskname.cloud_move": [
+  "4"
+ ],
+ "taskname.cloud_outage": [
+  "1",
+  "2",
+  "4",
+  "endless"
+ ],
+ "taskname.cost_per_team": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.cto_slides": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.cyrillic_branch": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.dark_theme": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.data_room": [
+  "4",
+  "endless"
+ ],
+ "taskname.dc_move": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.dd_platform": [
+  "4"
+ ],
+ "taskname.dd_security": [
+  "4"
+ ],
+ "taskname.deal_party": [
+  "4"
+ ],
+ "taskname.delivery_failed": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.delivery_status": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.deploy_consult@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.deploy_consult@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.deploy_consult@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.deps_audit@kyc": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.deps_audit@payments": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.deps_audit@regulatory": [
+  "3",
+  "endless"
+ ],
+ "taskname.dockerhub_ban": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.dora_metrics": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.dr_drill": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.engagement_survey": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.env_disk@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.env_disk@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.env_disk@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.escalation_boss": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.escalation_call": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.final_release": [
+  "4"
+ ],
+ "taskname.first_delivery": [
+  "1",
+  "2"
+ ],
+ "taskname.fjord_angry": [
+  "1",
+  "2"
+ ],
+ "taskname.fjord_openshift": [
+  "1",
+  "2"
+ ],
+ "taskname.fjord_vanilla": [
+  "1",
+  "2"
+ ],
+ "taskname.flaky_tests": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.freeze_broken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.grades": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.hackathon": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.hotfix_bypass": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.incident_review": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.integration_plan": [
+  "4"
+ ],
+ "taskname.intern_mentor": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.interviews": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.investor_brief": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.investor_demo": [
+  "2",
+  "3"
+ ],
+ "taskname.investor_doubts": [
+  "2"
+ ],
+ "taskname.investors_product": [
+  "2",
+  "3"
+ ],
+ "taskname.iso27001": [
+  "3",
+  "4"
+ ],
+ "taskname.it_license_report": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.it_new_mail": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.jenkins_leftovers@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.jenkins_leftovers@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.jenkins_leftovers@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.jenkins_migration": [
+  "1",
+  "2"
+ ],
+ "taskname.k8s_upgrade": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.key_leak": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.kyc_brazil": [
+  "2",
+  "3"
+ ],
+ "taskname.kyc_brazil_launch": [
+  "2",
+  "3"
+ ],
+ "taskname.kyc_brazil_slip": [
+  "2"
+ ],
+ "taskname.kyc_escalation": [
+  "1"
+ ],
+ "taskname.kyc_escalation2": [
+  "2"
+ ],
+ "taskname.kyc_first_release": [
+  "1",
+  "2"
+ ],
+ "taskname.kyc_pipelines": [
+  "1",
+  "2"
+ ],
+ "taskname.kyc_rollback": [
+  "1",
+  "2"
+ ],
+ "taskname.kyc_second_try": [
+  "2"
+ ],
+ "taskname.ldap_agents": [
+  "1",
+  "2"
+ ],
+ "taskname.ldap_blame": [
+  "1",
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.ldap_move": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.ldap_outage": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.ldap_plan": [
+  "1",
+  "2"
+ ],
+ "taskname.ldap_postmortem": [
+  "1",
+  "4"
+ ],
+ "taskname.legacy_deployer": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.license_audit": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.load_test@kyc": [
+  "2"
+ ],
+ "taskname.load_test@payments": [
+  "2",
+  "endless"
+ ],
+ "taskname.load_test@regulatory": [
+  "2",
+  "endless"
+ ],
+ "taskname.monorepo_oom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.multitenancy": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.new_messenger": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.new_vpn": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.newcomer_access@kyc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.newcomer_access@payments": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.newcomer_access@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.nightly_fail": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.old_jenkins_down": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.on_call_rota": [
+  "2"
+ ],
+ "taskname.onboard_kyc": [
+  "1"
+ ],
+ "taskname.onboard_payments": [
+  "2",
+  "3"
+ ],
+ "taskname.onboard_regulatory": [
+  "2",
+  "3"
+ ],
+ "taskname.onboarding_wizard": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.openshift_all": [
+  "3",
+  "4"
+ ],
+ "taskname.openshift_broken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.openshift_delivery": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.openshift_training": [
+  "3",
+  "4"
+ ],
+ "taskname.password_rotation": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.pipeline_alerts": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.pipeline_docs": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.pipeline_template": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.platform_budget": [
+  "2",
+  "3"
+ ],
+ "taskname.platform_okr": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.platform_sla": [
+  "2",
+  "endless"
+ ],
+ "taskname.portal_access": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.portal_blank@kyc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.portal_blank@payments": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.portal_blank@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.portal_button": [
+  "1",
+  "2"
+ ],
+ "taskname.portal_logs_disk": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.portal_search": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.portal_slow": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.postgres_upgrade": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.postmortem": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.prod_down_friday": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.proxy_everywhere": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.red_build@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.red_build@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.red_build@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.registry_full": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.regulator_report": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.release_checklist": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.release_process": [
+  "2",
+  "3"
+ ],
+ "taskname.release_train": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.reorg_names": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.resource_limits@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.resource_limits@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.resource_limits@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.retention": [
+  "4"
+ ],
+ "taskname.review_360": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.rivals": [
+  "3",
+  "4"
+ ],
+ "taskname.rivals_join": [
+  "3",
+  "4"
+ ],
+ "taskname.rivals_win": [
+  "3"
+ ],
+ "taskname.root_cert": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.runner_costs": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.runner_fleet_down": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.runners_out": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.runpay_last": [
+  "2",
+  "3"
+ ],
+ "taskname.runpay_rush": [
+  "2",
+  "3"
+ ],
+ "taskname.runpay_weekly": [
+  "2",
+  "3"
+ ],
+ "taskname.sbom": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.second_cluster": [
+  "2",
+  "3"
+ ],
+ "taskname.second_dc": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.secrets_in_logs": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.security_questionnaire": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.server_inventory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.service_pipeline@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.service_pipeline@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.service_pipeline@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.slow_build": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.slow_tests@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.slow_tests@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.slow_tests@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.sso_portal": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.stas_complaint": [
+  "1",
+  "2",
+  "3"
+ ],
+ "taskname.stas_hotfix": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.stas_postmortem": [
+  "1",
+  "4"
+ ],
+ "taskname.stas_release": [
+  "1",
+  "2"
+ ],
+ "taskname.subnets": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.taras_blocks": [
+  "3"
+ ],
+ "taskname.taras_fasttrack": [
+  "3",
+  "4"
+ ],
+ "taskname.taras_reference": [
+  "4"
+ ],
+ "taskname.taras_security": [
+  "3",
+  "4"
+ ],
+ "taskname.team_dashboard@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.team_dashboard@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.team_dashboard@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.team_offsite": [
+  "2",
+  "3"
+ ],
+ "taskname.test_env@kyc": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.test_env@payments": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.test_env@regulatory": [
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.timesheets": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.usb_ban": [
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.vault@kyc": [
+  "2",
+  "3",
+  "endless"
+ ],
+ "taskname.vault@payments": [
+  "2",
+  "endless"
+ ],
+ "taskname.vault@regulatory": [
+  "2",
+  "endless"
+ ],
+ "taskname.versions_freeze@kyc": [
+  "4"
+ ],
+ "taskname.versions_freeze@payments": [
+  "4"
+ ],
+ "taskname.versions_freeze@regulatory": [
+  "4"
+ ],
+ "taskname.versions_page@kyc": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.versions_page@payments": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.versions_page@regulatory": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "taskname.weekend_oncall": [
+  "3"
+ ],
+ "taskname.weekly_report": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "taskname.zerotrust": [
+  "2",
+  "3"
+ ],
+ "taskname.zerotrust_check": [
+  "2",
+  "3"
+ ],
+ "taskname.zerotrust_lockout": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "tired.gena": [
+  "1",
+  "2",
+  "3"
+ ],
+ "tired.hire": [
+  "endless"
+ ],
+ "to_end": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "trust.hurt": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "trust.trusts": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "trust.wary": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "unhappy.alex": [
+  "1",
+  "2",
+  "3"
+ ],
+ "unhappy.dima": [
+  "1",
+  "2"
+ ],
+ "unhappy.gena": [
+  "1",
+  "2",
+  "3"
+ ],
+ "unhappy.hire": [
+  "endless"
+ ],
+ "up.close": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "up.section": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "visit.open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "visit_button": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "visit_title": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "wd.fri": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "wd.mon": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "wd.thu": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "wd.tue": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "wd.wed": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "weight.w0": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "weight.w1": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "weight.w2": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "weight.w3": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "you": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ],
+ "you.sick_today": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "endless"
+ ]
+}

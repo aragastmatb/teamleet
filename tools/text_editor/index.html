@@ -16,6 +16,8 @@ header { position: sticky; top: 0; z-index: 5; display: flex; gap: 12px; align-i
 header h1 { font-size: 17px; margin: 0 8px 0 0; }
 header input[type=search] { flex: 1 1 260px; min-width: 180px; padding: 7px 10px; border-radius: 6px; border: 0; font: inherit; }
 header label { font-size: 13px; display: flex; gap: 5px; align-items: center; white-space: nowrap; }
+header select { padding: 6px 8px; border-radius: 6px; border: 0; font: inherit; font-size: 14px; }
+button.alldone { background: var(--good-bg); color: var(--good); border-color: #abf5d1; }
 header .stats { font-size: 13px; opacity: .85; white-space: nowrap; }
 .wrap { display: grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 54px); }
 nav { border-right: 1px solid var(--border); background: var(--surface); overflow-y: auto; max-height: calc(100vh - 54px); position: sticky; top: 54px; }
@@ -193,6 +195,10 @@ main h3 { margin: 22px 0 6px; font-size: 16px; }
 <header>
   <h1>Тексты Team1337</h1>
   <input type="search" id="q" placeholder="Поиск по всем текстам и ключам…">
+  <select id="chapter" title="Где игрок встречает текст: сюжетные сцены и задачи по своим файлам, остальное по прогонам ботов (tools/text_chapters.gd)">
+    <option value="">все главы</option><option value="1">глава 1</option><option value="2">глава 2</option><option value="3">глава 3</option>
+    <option value="4">глава 4</option><option value="endless">бесконечный режим</option><option value="none">боты не встретили</option>
+  </select>
   <label><input type="checkbox" id="onlyDash"> только с длинным тире</label>
   <label><input type="checkbox" id="onlyTodo"> только не готовые</label>
   <span class="stats" id="stats"></span>
@@ -223,6 +229,10 @@ const hasDash = it => /—/.test(it.ru || "") || /—/.test(it.en || "");
 // Marks and notes hang on a scene line's place in its scene (nk), on the key or table cell for the rest.
 const nkey = it => it.nk || it.id;
 const isDone = it => !!(DATA.notes[nkey(it)] && DATA.notes[nkey(it)].done);
+// The chapter picked at the top: "" all, "1".."4", "endless", or "none" for texts no bot run has met.
+const chapter = () => $("#chapter").value;
+const CH_NAME = { "1": "глава 1", "2": "глава 2", "3": "глава 3", "4": "глава 4", endless: "бесконечный режим", none: "боты не встретили" };
+const inChapter = it => { const c = chapter(); return !c || (c === "none" ? !(it.ch || []).length : (it.ch || []).includes(c)); };
 
 async function load() {
   const r = await fetch("/api/all");
@@ -236,7 +246,7 @@ function rebuildGroups() {
   for (const k in groups) delete groups[k];
   for (const sc of DATA.scenes) {
     const items = sc.rows.filter(r => r.type === "text");
-    items.forEach(it => byId[it.id] = it);
+    items.forEach(it => { byId[it.id] = it; it.ch = sc.ch; });
     const talk = sc.meta.some(m => m.startsWith("topic:"));
     groups["scene:" + sc.id] = { title: sc.id, sub: sc.file, section: talk ? "talks" : "scenes", kind: "scene", scene: sc, items };
   }
@@ -254,16 +264,23 @@ function rebuildGroups() {
 function itemsShown(g) {
   const q = $("#q").value.trim().toLowerCase();
   const dash = $("#onlyDash").checked, todo = $("#onlyTodo").checked;
-  return g.items.filter(it => (!dash || hasDash(it)) && (!todo || !isDone(it)) &&
+  return g.items.filter(it => inChapter(it) && (!dash || hasDash(it)) && (!todo || !isDone(it)) &&
     (!q || (it.ru || "").toLowerCase().includes(q) || (it.en || "").toLowerCase().includes(q) || (it.key || "").toLowerCase().includes(q) || g.title.toLowerCase().includes(q)));
 }
 
 function renderNav() {
   let total = 0, done = 0, dashes = 0;
-  for (const id in byId) { total++; if (isDone(byId[id])) done++; if (hasDash(byId[id])) dashes++; }
-  $("#stats").textContent = `текстов ${total} · готово ${done} · с тире ${dashes}`;
+  for (const id in byId) { if (!inChapter(byId[id])) continue; total++; if (isDone(byId[id])) done++; if (hasDash(byId[id])) dashes++; }
+  let places = 0, placesDone = 0;
+  for (const g of Object.values(groups)) {
+    const pool = g.items.filter(inChapter);
+    if (!pool.length) continue;
+    places++;
+    if (pool.every(isDone)) placesDone++;
+  }
+  $("#stats").textContent = (chapter() ? CH_NAME[chapter()] + ": " : "") + `строк ${total}, готово ${done} · мест ${places}, проверено целиком ${placesDone}` + (dashes ? ` · с тире ${dashes}` : "");
   const cur = location.hash.slice(1);
-  const filtering = $("#q").value.trim() || $("#onlyDash").checked || $("#onlyTodo").checked;
+  const filtering = $("#q").value.trim() || $("#onlyDash").checked || $("#onlyTodo").checked || chapter();
   const tool = (id, t) => `<a href="#tool:${id}" class="${cur === "tool:" + id ? "on" : ""}"><span>${t}</span></a>`;
   let html = `<details open><summary>Сцены: схема и связи</summary>${tool("new", "+ Новая сцена")}${tool("check", "Проверка всех сцен")}${tool("flags", "Отметки: кто ставит, кто читает")}${tool("catalog", "Справочник условий и эффектов")}</details>`;
   for (const [sec, title] of SECTIONS) {
@@ -273,8 +290,9 @@ function renderNav() {
       const shown = itemsShown(g);
       if (filtering && shown.length === 0) continue;
       count++;
-      const d = g.items.filter(isDone).length, dash = g.items.filter(hasDash).length;
-      const n = dash ? `<span class="n dash">— ${dash}</span>` : `<span class="n ${d === g.items.length ? "alldone" : ""}">${d}/${g.items.length}</span>`;
+      const pool = g.items.filter(inChapter);
+      const d = pool.filter(isDone).length, dash = pool.filter(hasDash).length;
+      const n = dash ? `<span class="n dash">— ${dash}</span>` : `<span class="n ${d === pool.length ? "alldone" : ""}">${d}/${pool.length}</span>`;
       const href = g.kind === "scene" ? "scheme:" + g.title : id;
       const on = id === cur || (g.kind === "scene" && cur === "scheme:" + g.title);
       links += `<a href="#${esc(href)}" class="${on ? "on" : ""}"><span>${esc(g.title)}</span>${n}</a>`;
@@ -327,10 +345,41 @@ function textBlock(it, opts = {}) {
     </div>`;
 }
 
+// "Checked it all": every line of a scene or group marked done at once (or unmarked); the count beside it
+// in the list turns green. Lines can still be marked one by one.
+function doneAllButton(gid) {
+  const g = groups[gid];
+  if (!g || !g.items.length) return "";
+  const all = g.items.every(isDone);
+  return `<button type="button" data-done-all="${esc(gid)}" class="${all ? "alldone" : ""}" title="${all ? "Снять отметки со всех строк здесь" : "Отметить готовыми все строки здесь"}">${all ? "✓ проверено целиком" : "отметить всё проверенным"}</button>`;
+}
+
+async function doneAll(gid) {
+  const g = groups[gid];
+  const done = !g.items.every(isDone);
+  const ids = [...new Set(g.items.map(nkey))];
+  try {
+    await post("/api/done_all", { ids, done });
+    for (const k of ids) {
+      const entry = Object.assign({}, DATA.notes[k] || {});
+      delete entry.done;
+      if (done) entry.done = true;
+      if (Object.keys(entry).length) DATA.notes[k] = entry; else delete DATA.notes[k];
+    }
+    toast(done ? "Всё здесь отмечено проверенным" : "Отметки сняты");
+    if ($("#nodes") && S.scene) {
+      drawMap();
+      const b = document.querySelector(`[data-done-all="${CSS.escape(gid)}"]`);
+      if (b) b.outerHTML = doneAllButton(gid);
+      renderNav();
+    } else route();
+  } catch (e) { toast("Не сохранилось: " + e.message, true); }
+}
+
 function renderScene(g) {
   const sc = g.scene;
   const shown = new Set(itemsShown(g).map(it => it.id));
-  let html = `<div style="margin-bottom:10px">${viewTabs(sc.id, "text")}</div><h2>${esc(sc.id)}</h2><div class="key">${esc(sc.file)}</div><div class="meta">${sc.meta.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div>`;
+  let html = `<div style="margin-bottom:10px">${viewTabs(sc.id, "text")} ${doneAllButton("scene:" + sc.id)}</div><h2>${esc(sc.id)}</h2><div class="key">${esc(sc.file)}</div><div class="meta">${chapterChips(sc.ch)}${sc.meta.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div>`;
   for (const r of sc.rows) {
     const cond = r.cond ? `<span class="chip cond">${esc(r.cond)}</span>` : "";
     if (r.type === "comment") html += `<div class="comment">${esc(r.text)}</div>`;
@@ -355,9 +404,16 @@ function renderScene(g) {
   return html;
 }
 
+function chapterChips(ch) {
+  if (!ch || !ch.length) return `<span class="chip dash">боты не встретили</span>`;
+  return ch.map(c => `<span class="chip">${esc(CH_NAME[c] || c)}</span>`).join("");
+}
+
 function renderList(g) {
   const shown = itemsShown(g);
-  let html = `<h2>${esc(g.title)}</h2>${g.sub ? `<div class="key">${esc(g.sub)}</div>` : ""}<div class="meta"></div>`;
+  const gid = Object.keys(groups).find(k => groups[k] === g);
+  const chs = [...new Set(g.items.flatMap(it => it.ch || []))].sort();
+  let html = `<div style="margin-bottom:10px">${doneAllButton(gid)}</div><h2>${esc(g.title)}</h2>${g.sub ? `<div class="key">${esc(g.sub)}</div>` : ""}<div class="meta">${chapterChips(chs)}</div>`;
   if (!shown.length) return html + `<div class="empty">Ничего не подходит под фильтр.</div>`;
   for (const it of shown) {
     const who = g.kind === "table" ? "" : it.who;
@@ -392,6 +448,7 @@ function route() {
       <p>Слева все тексты, разложенные по местам, где они звучат. Сцены показаны целиком, как пьеса: кто говорит, с какой эмоцией, условия, варианты игрока и куда они ведут.</p>
       <p>Изменённое поле подсвечивается оранжевым, и под ним появляется кнопка «Сохранить». Нажми её или ⌘S, а ещё правка сама сохраняется, как только уходишь из поля. Внизу всплывёт «Сохранено». В игре видно при следующем запуске.</p>
       <p>«Заметка для Claude»: напиши, что не так или что поменять в логике, я прочитаю. «Готово»: отметка для себя, чтобы видеть, что уже переписано.</p>
+      <p><b>Главы.</b> Список вверху оставляет только то, что игрок встречает в выбранной главе (или в бесконечном режиме). Сюжетные сцены и задачи знают свою главу сами. Про остальное (события в чате, разговоры, интерфейс) это узнают боты: они много раз проходят игру и записывают, что появилось на экране. Если текста нет ни в одной главе, он в «боты не встретили»: либо он редкий, либо до него не доходят. «Отметить всё проверенным» у сцены или группы ставит «готово» всем строкам разом. Счётчик сверху показывает, сколько осталось.</p>
       <p>Перевод на английский можно не трогать: скажи, и я переведу переписанное.</p>
       <p><b>Схема сцены.</b> Сцена слева в списке открывается схемой: ветки разговора, стрелки от вариантов игрока. Справа правится всё: реплики, эмоции, условия, эффекты, куда ведёт вариант. Сохраняется кнопкой «Сохранить» (или ⌘S), перед записью сцена проверяется, со сломанной в файл не попадёт. Вкладка «Текст» показывает ту же сцену пьесой.</p></div>`;
   } else {
@@ -524,6 +581,8 @@ document.addEventListener("click", e => {
     box.hidden = false;
     const ta = box.querySelector("textarea");
     grow(ta); ta.focus();
+  } else if (t.matches("[data-done-all]")) {
+    doneAll(t.dataset.doneAll);
   } else if (t.matches("[data-goto]")) {
     e.preventDefault();
     const el = document.getElementById("lbl-" + t.dataset.goto);
@@ -532,6 +591,8 @@ document.addEventListener("click", e => {
 });
 let qTimer = 0;
 $("#q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(() => { const g = groups[decodeURIComponent(location.hash.slice(1))]; if (g) route(); else renderNav(); }, 200); });
+$("#chapter").value = localStorage.getItem("chapter") || "";
+$("#chapter").addEventListener("change", () => { localStorage.setItem("chapter", chapter()); route(); });
 $("#onlyDash").addEventListener("change", route);
 $("#onlyTodo").addEventListener("change", route);
 window.addEventListener("hashchange", route);

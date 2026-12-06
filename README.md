@@ -1,6 +1,6 @@
 # Team1337 — a team lead simulator
 
-Godot 4.6, Russian and English (switch in-game). All UI built in code; the only assets are the Inter font (OFL, `fonts/`) and interface sounds by Kenney (CC0, `sounds/`), one cue per change on screen with a sound toggle in the top bar. Run with F5.
+Godot 4.6, Russian and English (switch in-game). All UI built in code. Art in `art/`: character portraits with emotions, scene backgrounds, key art, logo and category icons (generated, see `docs/art_brief.md` and `docs/art_style_test.md`). Fonts Nunito and Caveat (OFL, `fonts/`); interface sounds by Kenney (CC0, `sounds/`), one cue per change on screen with a sound toggle in the top bar. Run with F5.
 
 Play in the browser: https://aragastmatb.github.io/teamleet/ — every push to `main` rebuilds it (`.github/workflows/pages.yml`, single-threaded web export so it runs without special server headers). The loading page is our own: `web/shell.html`.
 

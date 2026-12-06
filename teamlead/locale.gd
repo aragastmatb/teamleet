@@ -3217,6 +3217,7 @@ static var FEMALE := {"vika": true, "marina": true, "boss": true, "olga": true}
 
 
 static func _find(key: String, in_lang: String):
+	_hit = key
 	for table in [C.TASK_TEXT[in_lang], EXTRA[in_lang], S[in_lang]]:
 		if table.has(key):
 			return table[key]
@@ -3229,13 +3230,21 @@ static func _find(key: String, in_lang: String):
 				var alt := ".".join(parts)
 				for table in [EXTRA[in_lang], S[in_lang]]:
 					if table.has(alt):
+						_hit = alt
 						return table[alt]
 	return null
+
+
+# tools/text_chapters.gd sets this to a Dictionary and gets every key that was put on screen; off in the game.
+static var seen = null
+static var _hit := ""
 
 
 # Task names and requests come from data/tasks.tsv (C.TASK_TEXT); everything else from S.
 static func t(key: String, args: Array = []) -> String:
 	var found = _find(key, lang)
+	if seen != null and found != null:
+		seen[_hit] = true
 	if found == null:
 		found = _find(key, "en")
 	var s: String = found if found != null else key
